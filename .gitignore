@@ -1,0 +1,10 @@
+.venv/
+.venv-psw/
+.upstream/
+__pycache__/
+*.py[cod]
+.cursor/
+.env
+.env.*
+*.pem
+credentials.json

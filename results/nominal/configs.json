@@ -1,0 +1,1561 @@
+{
+  "seed": 20261117,
+  "sim_seconds": 15.0,
+  "n_trials": 40,
+  "detector_thresholds": {
+    "min_height_m": 0.05,
+    "max_linear_speed": 0.05,
+    "max_angular_speed": 0.1,
+    "min_peg_contact_fraction": 0.2,
+    "max_floor_contact_fraction": 0.05,
+    "settle_window_s": 0.6
+  },
+  "hole_center_local": [
+    0.0,
+    0.099,
+    0.12
+  ],
+  "note": "Thresholds are copied from evaluate.py and were not fit on these trials. category is a construction stratum, not a ground-truth label.",
+  "trials": [
+    {
+      "category": "baseline_success",
+      "family": "baseline",
+      "intended_peg": "rack_peg_x_pos",
+      "mug_pos": [
+        0.115,
+        -0.102,
+        0.128
+      ],
+      "mug_quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "analysis": {
+        "hole_center_world": [
+          0.115,
+          -0.002999999999999989,
+          0.248
+        ],
+        "handle_hook_distance_m": -0.009474540093344305,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": true,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": 0.7666666666666667,
+        "clearance_m": 0.002103189678796887,
+        "local_hit": [
+          0.0,
+          0.102,
+          0.12043333333333334
+        ]
+      },
+      "initial_min_dist_m": null,
+      "scene": "mug_on_rack.xml",
+      "trial_id": "t000"
+    },
+    {
+      "category": "baseline_miss",
+      "family": "baseline",
+      "intended_peg": "",
+      "mug_pos": [
+        0.42,
+        -0.102,
+        0.128
+      ],
+      "mug_quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "analysis": {
+        "hole_center_world": [
+          0.42,
+          -0.002999999999999989,
+          0.248
+        ],
+        "handle_hook_distance_m": 0.2580512890377719,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": false,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": null,
+        "clearance_m": null,
+        "local_hit": null
+      },
+      "initial_min_dist_m": null,
+      "scene": "mug_miss.xml",
+      "trial_id": "t001"
+    },
+    {
+      "category": "clear_success",
+      "family": "clear_rack_peg_x_pos",
+      "intended_peg": "rack_peg_x_pos",
+      "mug_pos": [
+        0.0854585494199366,
+        -0.09689087302812843,
+        0.11671255243767971
+      ],
+      "mug_quat": [
+        0.9994954845415909,
+        0.01033340395871401,
+        0.01602707043364728,
+        0.02539941253083415
+      ],
+      "yaw_deg": 2.930800747525394,
+      "pitch_deg": 1.8058634129182423,
+      "roll_deg": 1.2308771400218212,
+      "analysis": {
+        "hole_center_world": [
+          0.08437234186004253,
+          -0.0004208180697346936,
+          0.23875086056042172
+        ],
+        "handle_hook_distance_m": -0.008127956879035019,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": true,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": 0.5613077815431403,
+        "clearance_m": 0.002985009983601959,
+        "local_hit": [
+          -4.7704895589362195e-18,
+          0.09932390896441169,
+          0.11509146749093593
+        ]
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t002.xml",
+      "trial_id": "t002"
+    },
+    {
+      "category": "clear_success",
+      "family": "clear_rack_peg_x_pos",
+      "intended_peg": "rack_peg_x_pos",
+      "mug_pos": [
+        0.07432125436242851,
+        -0.09464738111235609,
+        0.11218264939323909
+      ],
+      "mug_quat": [
+        0.9998623963377536,
+        0.011634406550847683,
+        0.011441682485952693,
+        -0.002986113833275272
+      ],
+      "yaw_deg": -0.3269701393729765,
+      "pitch_deg": 1.3150363732847428,
+      "roll_deg": 1.3295756526697584,
+      "analysis": {
+        "hole_center_world": [
+          0.07767606868342693,
+          0.0015239789546451082,
+          0.23441527484051825
+        ],
+        "handle_hook_distance_m": -0.008867070301278606,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": true,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": 0.5172173219998967,
+        "clearance_m": 0.005211923819339274,
+        "local_hit": [
+          -6.938893903907228e-18,
+          0.09739021380391105,
+          0.11634254993129299
+        ]
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t003.xml",
+      "trial_id": "t003"
+    },
+    {
+      "category": "clear_success",
+      "family": "clear_rack_peg_x_pos",
+      "intended_peg": "rack_peg_x_pos",
+      "mug_pos": [
+        0.1061547101373001,
+        -0.10101546218373919,
+        0.12370060816899056
+      ],
+      "mug_quat": [
+        0.9997826444341833,
+        -0.01593641622197362,
+        0.0013478577609080207,
+        0.013374520763294496
+      ],
+      "yaw_deg": 1.5300019175812825,
+      "pitch_deg": 0.1788441073554603,
+      "roll_deg": -1.8240330894823864,
+      "analysis": {
+        "hole_center_world": [
+          0.10377513906105618,
+          0.0017270691102228286,
+          0.2404880642796634
+        ],
+        "handle_hook_distance_m": -0.00956011126923664,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": true,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": 0.6921971229422044,
+        "clearance_m": 0.007350567463207922,
+        "local_hit": [
+          5.854691731421724e-18,
+          0.0971883664866618,
+          0.1226015983300839
+        ]
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t004.xml",
+      "trial_id": "t004"
+    },
+    {
+      "category": "clear_success",
+      "family": "clear_rack_peg_x_pos",
+      "intended_peg": "rack_peg_x_pos",
+      "mug_pos": [
+        0.09504661479735474,
+        -0.09558531342200695,
+        0.11690822080836238
+      ],
+      "mug_quat": [
+        0.9993014542844395,
+        0.01897993331994198,
+        -0.007843034631594425,
+        -0.031222626474121804
+      ],
+      "yaw_deg": -3.595144138247466,
+      "pitch_deg": -0.8302394613875022,
+      "roll_deg": 2.2022554150542906,
+      "analysis": {
+        "hole_center_world": [
+          0.09917166381172841,
+          -0.001342892054763109,
+          0.24061088846540152
+        ],
+        "handle_hook_distance_m": -0.01112430972136502,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": true,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": 0.6616713137785211,
+        "clearance_m": 0.0036268711894682677,
+        "local_hit": [
+          -6.5052130349130266e-18,
+          0.10035834561697457,
+          0.12031584936912991
+        ]
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t005.xml",
+      "trial_id": "t005"
+    },
+    {
+      "category": "clear_success",
+      "family": "clear_rack_peg_x_pos",
+      "intended_peg": "rack_peg_x_pos",
+      "mug_pos": [
+        0.07738550170110531,
+        -0.09337419641064133,
+        0.11422076398548035
+      ],
+      "mug_quat": [
+        0.9993349382135112,
+        0.018613572937910272,
+        0.016210056204728873,
+        -0.02684120425991948
+      ],
+      "yaw_deg": -3.042280214027837,
+      "pitch_deg": 1.9139073184379223,
+      "roll_deg": 2.083302257589235,
+      "analysis": {
+        "hole_center_world": [
+          0.0865241871460221,
+          0.0008458444653595826,
+          0.23767143561453058
+        ],
+        "handle_hook_distance_m": -0.009902921820315418,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": true,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": 0.5759075787857005,
+        "clearance_m": 0.004869363170323594,
+        "local_hit": [
+          4.336808689942018e-18,
+          0.09804739510113769,
+          0.11724926103296118
+        ]
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t006.xml",
+      "trial_id": "t006"
+    },
+    {
+      "category": "clear_success",
+      "family": "clear_rack_peg_x_pos",
+      "intended_peg": "rack_peg_x_pos",
+      "mug_pos": [
+        0.10187913382671994,
+        -0.1025555131984148,
+        0.12661032618263193
+      ],
+      "mug_quat": [
+        0.9995861639531413,
+        -0.017957299013834308,
+        -0.019767979067961333,
+        0.010689398913896343
+      ],
+      "yaw_deg": 1.2661585987751884,
+      "pitch_deg": -2.242882720593686,
+      "roll_deg": -2.0831718976350446,
+      "analysis": {
+        "hole_center_world": [
+          0.09504537440577786,
+          0.0006152690471892958,
+          0.242843236423264
+        ],
+        "handle_hook_distance_m": -0.008961630554698983,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": true,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": 0.6347133363890173,
+        "clearance_m": 0.004094163016514992,
+        "local_hit": [
+          -3.469446951953614e-18,
+          0.09851917642534785,
+          0.11619852310536231
+        ]
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t007.xml",
+      "trial_id": "t007"
+    },
+    {
+      "category": "clear_success",
+      "family": "clear_rack_peg_x_pos",
+      "intended_peg": "rack_peg_x_pos",
+      "mug_pos": [
+        0.09140343984421209,
+        -0.09033483782604183,
+        0.12228490197990358
+      ],
+      "mug_quat": [
+        0.9996215206967423,
+        0.023369450473619855,
+        0.012674147162382712,
+        -0.007074612229639786
+      ],
+      "yaw_deg": -0.7767231093869151,
+      "pitch_deg": 1.4709075619580556,
+      "roll_deg": 2.668497008145227,
+      "analysis": {
+        "hole_center_world": [
+          0.09586329300755032,
+          0.0029190533947051345,
+          0.24672292463355455
+        ],
+        "handle_hook_distance_m": -0.005245561820736198,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": true,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": 0.6375481434946869,
+        "clearance_m": 0.005648277290961682,
+        "local_hit": [
+          -4.336808689942018e-19,
+          0.09573395893649894,
+          0.11268466079731831
+        ]
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t008.xml",
+      "trial_id": "t008"
+    },
+    {
+      "category": "clear_success",
+      "family": "clear_rack_peg_x_pos",
+      "intended_peg": "rack_peg_x_pos",
+      "mug_pos": [
+        0.09825876331567131,
+        -0.1002495783034759,
+        0.12486332532844983
+      ],
+      "mug_quat": [
+        0.9997782576529223,
+        -0.019787210815954963,
+        -0.006600104641286551,
+        -0.0028879804944169055
+      ],
+      "yaw_deg": -0.3159290076069059,
+      "pitch_deg": -0.7627194434318714,
+      "roll_deg": -2.265551327646441,
+      "analysis": {
+        "hole_center_world": [
+          0.09728635594435929,
+          0.0034236988066126822,
+          0.24084567759446918
+        ],
+        "handle_hook_distance_m": -0.009001371833490663,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": true,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": 0.6485209137245362,
+        "clearance_m": 0.007110639083465747,
+        "local_hit": [
+          1.3660947373317356e-17,
+          0.09561063908346575,
+          0.1190645201884288
+        ]
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t009.xml",
+      "trial_id": "t009"
+    },
+    {
+      "category": "clear_success",
+      "family": "clear_rack_peg_x_pos",
+      "intended_peg": "rack_peg_x_pos",
+      "mug_pos": [
+        0.11531091664619153,
+        -0.09668844819322692,
+        0.1254120987660669
+      ],
+      "mug_quat": [
+        0.9989637415938195,
+        0.016534480927934057,
+        0.0038772223464218617,
+        0.042225834132639035
+      ],
+      "yaw_deg": 4.846932773250671,
+      "pitch_deg": 0.36383319967531325,
+      "roll_deg": 1.911902679935121,
+      "analysis": {
+        "hole_center_world": [
+          0.1080686915352768,
+          -0.0020204881150145543,
+          0.2486457285514174
+        ],
+        "handle_hook_distance_m": -0.008751478670504883,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": true,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": 0.7191634113443158,
+        "clearance_m": 0.0018697799097154005,
+        "local_hit": [
+          -9.540979117872439e-18,
+          0.10090892767361409,
+          0.11634908174780796
+        ]
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t010.xml",
+      "trial_id": "t010"
+    },
+    {
+      "category": "clear_success",
+      "family": "clear_rack_peg_y_pos",
+      "intended_peg": "rack_peg_y_pos",
+      "mug_pos": [
+        0.09467519578535227,
+        0.08174363605978081,
+        0.31126650931821176
+      ],
+      "mug_quat": [
+        0.6971251362013446,
+        -0.005072549209192023,
+        0.03194874803981134,
+        0.7162193038584381
+      ],
+      "yaw_deg": 91.60559544161242,
+      "pitch_deg": 2.969862195785373,
+      "roll_deg": 2.220437963129413,
+      "analysis": {
+        "hole_center_world": [
+          0.0002562128379371559,
+          0.08551090610199805,
+          0.4348458900239134
+        ],
+        "handle_hook_distance_m": -0.009703746040536384,
+        "closest_peg": "rack_peg_y_pos",
+        "threaded": true,
+        "peg_name": "rack_peg_y_pos",
+        "peg_t": 0.6119320918400917,
+        "clearance_m": 0.0054591379915755155,
+        "local_hit": [
+          8.673617379884035e-18,
+          0.09937611306206208,
+          0.12320537649368506
+        ]
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t011.xml",
+      "trial_id": "t011"
+    },
+    {
+      "category": "clear_success",
+      "family": "clear_rack_peg_y_pos",
+      "intended_peg": "rack_peg_y_pos",
+      "mug_pos": [
+        0.09949019138567036,
+        0.08719453412228817,
+        0.3118208171926047
+      ],
+      "mug_quat": [
+        0.6851093944901913,
+        0.006261460892070655,
+        -5.858769505739285e-05,
+        0.7284132812190224
+      ],
+      "yaw_deg": 93.50722555410181,
+      "pitch_deg": -0.5272512549813122,
+      "roll_deg": 0.4867093740593318,
+      "analysis": {
+        "hole_center_world": [
+          0.0017646380580005894,
+          0.08009097070429186,
+          0.4326523346603882
+        ],
+        "handle_hook_distance_m": -0.009635515263988093,
+        "closest_peg": "rack_peg_y_pos",
+        "threaded": true,
+        "peg_name": "rack_peg_y_pos",
+        "peg_t": 0.5711431770196719,
+        "clearance_m": 0.0038817271071715335,
+        "local_hit": [
+          4.553649124439119e-18,
+          0.10079026081019843,
+          0.12245495973181907
+        ]
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t012.xml",
+      "trial_id": "t012"
+    },
+    {
+      "category": "obvious_miss",
+      "family": "far_side",
+      "intended_peg": "",
+      "mug_pos": [
+        0.55,
+        -0.05,
+        0.18
+      ],
+      "mug_quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "analysis": {
+        "hole_center_world": [
+          0.55,
+          0.049,
+          0.3
+        ],
+        "handle_hook_distance_m": 0.39200710747773027,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": false,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": null,
+        "clearance_m": null,
+        "local_hit": null
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t013.xml",
+      "trial_id": "t013"
+    },
+    {
+      "category": "obvious_miss",
+      "family": "far_side",
+      "intended_peg": "",
+      "mug_pos": [
+        0.36,
+        0.22,
+        0.16
+      ],
+      "mug_quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "analysis": {
+        "hole_center_world": [
+          0.36,
+          0.319,
+          0.28
+        ],
+        "handle_hook_distance_m": 0.3697119830669886,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": false,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": null,
+        "clearance_m": null,
+        "local_hit": null
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t014.xml",
+      "trial_id": "t014"
+    },
+    {
+      "category": "obvious_miss",
+      "family": "far_side",
+      "intended_peg": "",
+      "mug_pos": [
+        -0.42,
+        0.02,
+        0.22
+      ],
+      "mug_quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "analysis": {
+        "hole_center_world": [
+          -0.42,
+          0.11900000000000001,
+          0.33999999999999997
+        ],
+        "handle_hook_distance_m": 0.29194375506815706,
+        "closest_peg": "rack_peg_x_neg",
+        "threaded": false,
+        "peg_name": "rack_peg_x_neg",
+        "peg_t": null,
+        "clearance_m": null,
+        "local_hit": null
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t015.xml",
+      "trial_id": "t015"
+    },
+    {
+      "category": "obvious_miss",
+      "family": "far_side",
+      "intended_peg": "",
+      "mug_pos": [
+        0.02,
+        -0.5,
+        0.19
+      ],
+      "mug_quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "analysis": {
+        "hole_center_world": [
+          0.02,
+          -0.401,
+          0.31
+        ],
+        "handle_hook_distance_m": 0.2922244657063164,
+        "closest_peg": "rack_peg_y_neg",
+        "threaded": false,
+        "peg_name": "rack_peg_y_neg",
+        "peg_t": null,
+        "clearance_m": null,
+        "local_hit": null
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t016.xml",
+      "trial_id": "t016"
+    },
+    {
+      "category": "obvious_miss",
+      "family": "far_side",
+      "intended_peg": "",
+      "mug_pos": [
+        -0.02,
+        0.5,
+        0.24
+      ],
+      "mug_quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "analysis": {
+        "hole_center_world": [
+          -0.02,
+          0.599,
+          0.36
+        ],
+        "handle_hook_distance_m": 0.4590050370886826,
+        "closest_peg": "rack_peg_y_pos",
+        "threaded": false,
+        "peg_name": "rack_peg_y_pos",
+        "peg_t": null,
+        "clearance_m": null,
+        "local_hit": null
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t017.xml",
+      "trial_id": "t017"
+    },
+    {
+      "category": "obvious_miss",
+      "family": "far_turned",
+      "intended_peg": "",
+      "mug_pos": [
+        0.62,
+        0.18,
+        0.28
+      ],
+      "mug_quat": [
+        0.9914448613738104,
+        0.0,
+        0.0,
+        0.13052619222005157
+      ],
+      "yaw_deg": 15.0,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "analysis": {
+        "hole_center_world": [
+          0.5943769145348504,
+          0.2756266568026178,
+          0.4
+        ],
+        "handle_hook_distance_m": 0.5275610114715761,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": false,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": null,
+        "clearance_m": null,
+        "local_hit": null
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t018.xml",
+      "trial_id": "t018"
+    },
+    {
+      "category": "obvious_miss",
+      "family": "far_turned",
+      "intended_peg": "",
+      "mug_pos": [
+        -0.28,
+        -0.36,
+        0.16
+      ],
+      "mug_quat": [
+        0.9961946980917455,
+        0.0,
+        0.08715574274765817,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "pitch_deg": 10.0,
+      "roll_deg": 0.0,
+      "analysis": {
+        "hole_center_world": [
+          -0.25916221867996836,
+          -0.261,
+          0.27817693036146496
+        ],
+        "handle_hook_distance_m": 0.2707155036026173,
+        "closest_peg": "rack_peg_x_neg",
+        "threaded": false,
+        "peg_name": "rack_peg_x_neg",
+        "peg_t": null,
+        "clearance_m": null,
+        "local_hit": null
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t019.xml",
+      "trial_id": "t019"
+    },
+    {
+      "category": "obvious_miss",
+      "family": "far_turned",
+      "intended_peg": "",
+      "mug_pos": [
+        0.33,
+        -0.28,
+        0.12
+      ],
+      "mug_quat": [
+        0.9838704342468719,
+        0.042956710859025644,
+        -0.007574427126938522,
+        -0.1734829030790772
+      ],
+      "yaw_deg": -20.0,
+      "pitch_deg": 0.0,
+      "roll_deg": 5.0,
+      "analysis": {
+        "hole_center_world": [
+          0.3601540643335943,
+          -0.19715238913866767,
+          0.2481717823030276
+        ],
+        "handle_hook_distance_m": 0.2761468156932791,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": false,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": null,
+        "clearance_m": null,
+        "local_hit": null
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t020.xml",
+      "trial_id": "t020"
+    },
+    {
+      "category": "obvious_miss",
+      "family": "handle_reversed",
+      "intended_peg": "",
+      "mug_pos": [
+        0.115,
+        -0.102,
+        0.128
+      ],
+      "mug_quat": [
+        6.123233995736766e-17,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "yaw_deg": 180.0,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "analysis": {
+        "hole_center_world": [
+          0.11499999999999999,
+          -0.201,
+          0.248
+        ],
+        "handle_hook_distance_m": 0.1885003816106994,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": false,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": 0.7666666666666668,
+        "clearance_m": 0.013499999999999995,
+        "local_hit": [
+          -1.3863904565114555e-18,
+          -0.102,
+          0.12043333333333334
+        ]
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t021.xml",
+      "trial_id": "t021"
+    },
+    {
+      "category": "obvious_miss",
+      "family": "beyond_tip",
+      "intended_peg": "",
+      "mug_pos": [
+        0.48,
+        -0.102,
+        0.128
+      ],
+      "mug_quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "analysis": {
+        "hole_center_world": [
+          0.48,
+          -0.002999999999999989,
+          0.248
+        ],
+        "handle_hook_distance_m": 0.31795120668564664,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": false,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": null,
+        "clearance_m": null,
+        "local_hit": null
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t022.xml",
+      "trial_id": "t022"
+    },
+    {
+      "category": "obvious_miss",
+      "family": "lateral",
+      "intended_peg": "",
+      "mug_pos": [
+        0.115,
+        0.22,
+        0.13
+      ],
+      "mug_quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "analysis": {
+        "hole_center_world": [
+          0.115,
+          0.319,
+          0.25
+        ],
+        "handle_hook_distance_m": 0.29068641130499234,
+        "closest_peg": "rack_peg_y_pos",
+        "threaded": false,
+        "peg_name": "rack_peg_y_pos",
+        "peg_t": null,
+        "clearance_m": null,
+        "local_hit": null
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t023.xml",
+      "trial_id": "t023"
+    },
+    {
+      "category": "obvious_miss",
+      "family": "lateral",
+      "intended_peg": "",
+      "mug_pos": [
+        0.1,
+        -0.28,
+        0.14
+      ],
+      "mug_quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_deg": 0.0,
+      "pitch_deg": 0.0,
+      "roll_deg": 0.0,
+      "analysis": {
+        "hole_center_world": [
+          0.1,
+          -0.18100000000000002,
+          0.26
+        ],
+        "handle_hook_distance_m": 0.16928467068821376,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": false,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": 0.6666666666666667,
+        "clearance_m": 0.1288498522555532,
+        "local_hit": [
+          0.0,
+          0.28,
+          0.10133333333333333
+        ]
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t024.xml",
+      "trial_id": "t024"
+    },
+    {
+      "category": "obvious_miss",
+      "family": "high_offset",
+      "intended_peg": "",
+      "mug_pos": [
+        0.2,
+        0.2,
+        0.35
+      ],
+      "mug_quat": [
+        0.9316534201490776,
+        -0.044642586970855824,
+        0.12265449964846552,
+        0.3390941135865684
+      ],
+      "yaw_deg": 40.0,
+      "pitch_deg": 15.0,
+      "roll_deg": 0.0,
+      "analysis": {
+        "hole_center_world": [
+          0.16015605359393018,
+          0.2958022809099151,
+          0.4659110991546882
+        ],
+        "handle_hook_distance_m": 0.21093750836167643,
+        "closest_peg": "rack_peg_y_pos",
+        "threaded": false,
+        "peg_name": "rack_peg_y_pos",
+        "peg_t": null,
+        "clearance_m": null,
+        "local_hit": null
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t025.xml",
+      "trial_id": "t025"
+    },
+    {
+      "category": "borderline",
+      "family": "near_tip",
+      "intended_peg": "rack_peg_x_pos",
+      "mug_pos": [
+        0.1348933353135147,
+        -0.10031277407877492,
+        0.1420811038344638
+      ],
+      "mug_quat": [
+        0.9998889295897005,
+        -0.002093093676772187,
+        0.01275631011020755,
+        -0.007417816066435316
+      ],
+      "yaw_deg": -0.8532928490030169,
+      "pitch_deg": 1.4599819252498611,
+      "roll_deg": -0.2507495370184172,
+      "analysis": {
+        "hole_center_world": [
+          0.13942151379931508,
+          -0.00084495933982974,
+          0.2616078766958592
+        ],
+        "handle_hook_distance_m": -0.010813330947288811,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": true,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": 0.9292838845872334,
+        "clearance_m": 0.0035046741988601117,
+        "local_hit": [
+          -1.3444106938820255e-17,
+          0.09985155693697638,
+          0.11837446137655488
+        ]
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t026.xml",
+      "trial_id": "t026"
+    },
+    {
+      "category": "borderline",
+      "family": "near_tip",
+      "intended_peg": "rack_peg_x_pos",
+      "mug_pos": [
+        0.1406177256043564,
+        -0.10297528154370442,
+        0.1439761868435004
+      ],
+      "mug_quat": [
+        0.9998096999346323,
+        -0.014823225237257626,
+        0.001122866169237149,
+        -0.012632303105614098
+      ],
+      "yaw_deg": -1.4493442546378672,
+      "pitch_deg": 0.10718912298054484,
+      "roll_deg": -1.7001711238114527,
+      "analysis": {
+        "hole_center_world": [
+          0.14342952698173514,
+          -0.0004968907573903447,
+          0.260985900948192
+        ],
+        "handle_hook_distance_m": -0.011543628038285684,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": true,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": 0.9562920230870147,
+        "clearance_m": 0.004660820733176082,
+        "local_hit": [
+          -7.535205098774256e-18,
+          0.09946985030197826,
+          0.12092518167264518
+        ]
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t027.xml",
+      "trial_id": "t027"
+    },
+    {
+      "category": "borderline",
+      "family": "near_tip",
+      "intended_peg": "rack_peg_x_pos",
+      "mug_pos": [
+        0.137391379218117,
+        -0.1028968403782348,
+        0.14575606976135003
+      ],
+      "mug_quat": [
+        0.9995654391674879,
+        -0.013749736184433481,
+        0.017137627965383623,
+        -0.019651444844736698
+      ],
+      "yaw_deg": -2.2798109099458825,
+      "pitch_deg": 1.932377529745951,
+      "roll_deg": -1.6146428560001076,
+      "analysis": {
+        "hole_center_world": [
+          0.14541011000366527,
+          -0.0007930611502452306,
+          0.26285226194517325
+        ],
+        "handle_hook_distance_m": -0.011706621872154366,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": true,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": 0.9696089613941397,
+        "clearance_m": 0.004069158035694378,
+        "local_hit": [
+          -2.168404344971009e-17,
+          0.09979364343322956,
+          0.12001233608097714
+        ]
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t028.xml",
+      "trial_id": "t028"
+    },
+    {
+      "category": "borderline",
+      "family": "just_off_tip",
+      "intended_peg": "rack_peg_x_pos",
+      "mug_pos": [
+        0.17316451914980177,
+        -0.09937120300088813,
+        0.15421308658268862
+      ],
+      "mug_quat": [
+        0.9994206165959651,
+        -0.0021708050661743265,
+        0.008358976177105243,
+        0.032921820204482775
+      ],
+      "yaw_deg": 3.7715558871282475,
+      "pitch_deg": 0.9655483376728706,
+      "roll_deg": -0.21710839709158636,
+      "analysis": {
+        "hole_center_world": [
+          0.16863402252672913,
+          0.0,
+          0.2738201039959851
+        ],
+        "handle_hook_distance_m": 0.008116038174844385,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": false,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": null,
+        "clearance_m": null,
+        "local_hit": null
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t029.xml",
+      "trial_id": "t029"
+    },
+    {
+      "category": "borderline",
+      "family": "just_off_tip",
+      "intended_peg": "rack_peg_x_pos",
+      "mug_pos": [
+        0.18166712133977625,
+        -0.10263835062947281,
+        0.16316788256777273
+      ],
+      "mug_quat": [
+        0.9998487637062123,
+        -0.015351374500201449,
+        0.005708030335077034,
+        0.005848367790024717
+      ],
+      "yaw_deg": 0.6600899820920825,
+      "pitch_deg": 0.6642961410888422,
+      "roll_deg": -1.7554391129161617,
+      "analysis": {
+        "hole_center_world": [
+          0.181840142456926,
+          0.0,
+          0.280071000762945
+        ],
+        "handle_hook_distance_m": 0.02272683260916358,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": false,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": null,
+        "clearance_m": null,
+        "local_hit": null
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t030.xml",
+      "trial_id": "t030"
+    },
+    {
+      "category": "borderline",
+      "family": "just_off_tip",
+      "intended_peg": "rack_peg_x_pos",
+      "mug_pos": [
+        0.17473341935076356,
+        -0.09707350364687853,
+        0.15363918191383152
+      ],
+      "mug_quat": [
+        0.9999119981376025,
+        0.007904259579748392,
+        -0.009250441149683406,
+        0.005286586753250093
+      ],
+      "yaw_deg": 0.5974802108182997,
+      "pitch_deg": -1.0647788632687885,
+      "roll_deg": 0.9002703110105563,
+      "analysis": {
+        "hole_center_world": [
+          0.17146240821770342,
+          0.0,
+          0.27515887322304633
+        ],
+        "handle_hook_distance_m": 0.01124526630015488,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": false,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": null,
+        "clearance_m": null,
+        "local_hit": null
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t031.xml",
+      "trial_id": "t031"
+    },
+    {
+      "category": "borderline",
+      "family": "tight_clearance",
+      "intended_peg": "rack_peg_x_pos",
+      "mug_pos": [
+        0.09607784677528375,
+        -0.1061208541816019,
+        0.12333440913760127
+      ],
+      "mug_quat": [
+        0.999774725062876,
+        -0.0055447375258576796,
+        0.01167272480591075,
+        0.016837532682245235
+      ],
+      "yaw_deg": 1.9224805994811174,
+      "pitch_deg": 1.3481170270772593,
+      "roll_deg": -0.6128965030780558,
+      "analysis": {
+        "hole_center_world": [
+          0.09551036786643458,
+          -0.005805468215562118,
+          0.24223563413622134
+        ],
+        "handle_hook_distance_m": -0.0060819765756642856,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": false,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": 0.6349414360254986,
+        "clearance_m": -0.0016972883657387864,
+        "local_hit": [
+          -1.951563910473908e-17,
+          0.10484465306616686,
+          0.11690667679103198
+        ]
+      },
+      "initial_min_dist_m": -0.0020766305941693364,
+      "scene": "results/nominal/scenes/t032.xml",
+      "trial_id": "t032"
+    },
+    {
+      "category": "borderline",
+      "family": "tight_clearance",
+      "intended_peg": "rack_peg_x_pos",
+      "mug_pos": [
+        0.09147540935539275,
+        -0.09126057127429987,
+        0.11197179888612774
+      ],
+      "mug_quat": [
+        0.9998210777362538,
+        -0.003365964242842426,
+        0.009052003667415924,
+        0.01626480951738785
+      ],
+      "yaw_deg": 1.8606204241338968,
+      "pitch_deg": 1.0434288115322308,
+      "roll_deg": -0.36883457138003983,
+      "analysis": {
+        "hole_center_world": [
+          0.09040847342213403,
+          0.00852782759135616,
+          0.2313122241390279
+        ],
+        "handle_hook_distance_m": -0.0026375651049863735,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": true,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": 0.6052577617211681,
+        "clearance_m": 0.0019280530022838492,
+        "local_hit": [
+          -1.734723475976807e-18,
+          0.09042805300228385,
+          0.12560695151794607
+        ]
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t033.xml",
+      "trial_id": "t033"
+    },
+    {
+      "category": "borderline",
+      "family": "tight_clearance",
+      "intended_peg": "rack_peg_x_pos",
+      "mug_pos": [
+        0.09883284698492217,
+        -0.10037153086392474,
+        0.11023204751307164
+      ],
+      "mug_quat": [
+        0.9997429630048262,
+        0.015224870605593235,
+        -0.01651125187107869,
+        -0.0030967400639370806
+      ],
+      "yaw_deg": -0.3837861582669939,
+      "pitch_deg": -1.886501905676624,
+      "roll_deg": 1.7512741280627595,
+      "analysis": {
+        "hole_center_world": [
+          0.0954230730624068,
+          -0.00506008367465513,
+          0.2331348606480215
+        ],
+        "handle_hook_distance_m": -0.005061566594617177,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": true,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": 0.6350720772196154,
+        "clearance_m": 0.0016452004643581573,
+        "local_hit": [
+          -4.336808689942018e-18,
+          0.10423861609375226,
+          0.12580109997933292
+        ]
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t034.xml",
+      "trial_id": "t034"
+    },
+    {
+      "category": "borderline",
+      "family": "high_in_hole",
+      "intended_peg": "rack_peg_x_pos",
+      "mug_pos": [
+        0.09974305400646112,
+        -0.1012469447896598,
+        0.10556442649977649
+      ],
+      "mug_quat": [
+        0.999874255782969,
+        -0.008705087012477282,
+        0.007530955770229365,
+        0.010907739809245011
+      ],
+      "yaw_deg": 1.2425072480898711,
+      "pitch_deg": 0.873790109937842,
+      "roll_deg": -0.988154743817597,
+      "analysis": {
+        "hole_center_world": [
+          0.09935502612156419,
+          -0.0001768335955287248,
+          0.2238255023344167
+        ],
+        "handle_hook_distance_m": 0.003049704928780702,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": true,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": 0.6641033417545008,
+        "clearance_m": 2.8082356224612762e-05,
+        "local_hit": [
+          2.6020852139652106e-18,
+          0.09887228750321324,
+          0.13732822446083193
+        ]
+      },
+      "initial_min_dist_m": -0.0008867464788726489,
+      "scene": "results/nominal/scenes/t035.xml",
+      "trial_id": "t035"
+    },
+    {
+      "category": "borderline",
+      "family": "high_in_hole",
+      "intended_peg": "rack_peg_x_pos",
+      "mug_pos": [
+        0.10288389448029889,
+        -0.09702157925341365,
+        0.10660444738883129
+      ],
+      "mug_quat": [
+        0.9997695885154207,
+        -0.0036817743596139203,
+        -0.0010985259242891996,
+        -0.021118893391103944
+      ],
+      "yaw_deg": -2.4197517804585944,
+      "pitch_deg": -0.13476298463226044,
+      "roll_deg": -0.4191494669005622,
+      "analysis": {
+        "hole_center_world": [
+          0.10682034843789372,
+          0.0027764174139434383,
+          0.22587667463147953
+        ],
+        "handle_hook_distance_m": 0.0046152890092815806,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": true,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": 0.7110614360021377,
+        "clearance_m": 0.0013474327106050444,
+        "local_hit": [
+          -1.1384122811097797e-18,
+          0.09608319785279645,
+          0.13858789839367894
+        ]
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t036.xml",
+      "trial_id": "t036"
+    },
+    {
+      "category": "borderline",
+      "family": "yaw_offset",
+      "intended_peg": "rack_peg_x_pos",
+      "mug_pos": [
+        0.13410249304571883,
+        -0.08967844461274643,
+        0.11457247802845175
+      ],
+      "mug_quat": [
+        0.9754774207757566,
+        -0.009695542871460178,
+        0.0003534601293982741,
+        0.2198855908672558
+      ],
+      "yaw_deg": 25.40317986084135,
+      "pitch_deg": 0.28381036688384675,
+      "roll_deg": -1.0749522183376379,
+      "analysis": {
+        "hole_center_world": [
+          0.09120320727978065,
+          0.0020182283622175445,
+          0.2326926348438526
+        ],
+        "handle_hook_distance_m": -0.007978138719771856,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": true,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": 0.6145918516941894,
+        "clearance_m": 0.008161770356060149,
+        "local_hit": [
+          -1.3227266504323154e-17,
+          0.09666177035606015,
+          0.12490044368935928
+        ]
+      },
+      "initial_min_dist_m": -0.0015621032464945006,
+      "scene": "results/nominal/scenes/t037.xml",
+      "trial_id": "t037"
+    },
+    {
+      "category": "borderline",
+      "family": "yaw_offset",
+      "intended_peg": "rack_peg_x_pos",
+      "mug_pos": [
+        0.15031444059015756,
+        -0.09215612148315906,
+        0.13016667858015443
+      ],
+      "mug_quat": [
+        0.9755139062945605,
+        -0.010355082746796642,
+        -0.01282055048640713,
+        0.2193194573503682
+      ],
+      "yaw_deg": 25.356781410009695,
+      "pitch_deg": -1.1729900448381922,
+      "roll_deg": -1.480232672469441,
+      "analysis": {
+        "hole_center_world": [
+          0.1044321417550199,
+          -0.0009518199504347513,
+          0.24754465792692554
+        ],
+        "handle_hook_distance_m": -0.00866211852932723,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": true,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": 0.6938537679270878,
+        "clearance_m": 0.0024299486104764467,
+        "local_hit": [
+          2.42861286636753e-17,
+          0.1001220284859765,
+          0.1157456269027248
+        ]
+      },
+      "initial_min_dist_m": -0.001206549563120862,
+      "scene": "results/nominal/scenes/t038.xml",
+      "trial_id": "t038"
+    },
+    {
+      "category": "borderline",
+      "family": "yaw_offset",
+      "intended_peg": "rack_peg_x_pos",
+      "mug_pos": [
+        0.12377703630494379,
+        -0.09508453765115904,
+        0.11487646432434293
+      ],
+      "mug_quat": [
+        0.991036841816799,
+        0.008419822409411604,
+        0.009298018689336142,
+        0.13299861503351007
+      ],
+      "yaw_deg": 15.295910562958937,
+      "pitch_deg": 0.9276425075023687,
+      "roll_deg": 1.0981103221495796,
+      "analysis": {
+        "hole_center_world": [
+          0.10017512574700543,
+          -0.0013067789474367347,
+          0.2367357347575829
+        ],
+        "handle_hook_distance_m": -0.00807225822931325,
+        "closest_peg": "rack_peg_x_pos",
+        "threaded": true,
+        "peg_name": "rack_peg_x_pos",
+        "peg_t": 0.6659604499050439,
+        "clearance_m": 0.00487496895492583,
+        "local_hit": [
+          -1.8214596497756474e-17,
+          0.10042154819352006,
+          0.12452164047141402
+        ]
+      },
+      "initial_min_dist_m": null,
+      "scene": "results/nominal/scenes/t039.xml",
+      "trial_id": "t039"
+    }
+  ]
+}

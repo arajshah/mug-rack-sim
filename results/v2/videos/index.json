@@ -1,0 +1,83 @@
+[
+  {
+    "file": "results/v2/videos/01_original_success.mp4",
+    "trial_id": "t000",
+    "outcome": "hanging_and_settled",
+    "original_prediction": "PASS",
+    "hanging_prediction": "PASS",
+    "settled_prediction": "SETTLED",
+    "role": "01_original_success"
+  },
+  {
+    "file": "results/v2/videos/02_original_failure.mp4",
+    "trial_id": "t001",
+    "outcome": "not_hanging_settled",
+    "original_prediction": "FAIL",
+    "hanging_prediction": "FAIL",
+    "settled_prediction": "SETTLED",
+    "role": "02_original_failure"
+  },
+  {
+    "file": "results/v2/videos/03_borderline_success.mp4",
+    "trial_id": "t026",
+    "outcome": "hanging_and_settled",
+    "original_prediction": "PASS",
+    "hanging_prediction": "PASS",
+    "settled_prediction": "SETTLED",
+    "role": "03_borderline_success"
+  },
+  {
+    "file": "results/v2/videos/04_borderline_failure.mp4",
+    "trial_id": "t029",
+    "outcome": "not_hanging_settled",
+    "original_prediction": "FAIL",
+    "hanging_prediction": "FAIL",
+    "settled_prediction": "SETTLED",
+    "role": "04_borderline_failure"
+  },
+  {
+    "file": "results/v2/videos/05_longer_peg_becomes_hang.mp4",
+    "trial_id": "longer_x_peg/t029",
+    "outcome": "hanging_and_settled",
+    "original_prediction": "PASS",
+    "hanging_prediction": "PASS",
+    "settled_prediction": "SETTLED",
+    "role": "05_longer_peg_becomes_hang"
+  },
+  {
+    "file": "results/v2/videos/06_shorter_peg_becomes_failure.mp4",
+    "trial_id": "shorter_x_peg/t000",
+    "outcome": "not_hanging_settled",
+    "original_prediction": "FAIL",
+    "hanging_prediction": "FAIL",
+    "settled_prediction": "SETTLED",
+    "role": "06_shorter_peg_becomes_failure"
+  },
+  {
+    "file": "results/v2/videos/07_larger_mug_still_swinging.mp4",
+    "trial_id": "mug_scale_105/t008",
+    "outcome": "hanging_not_settled",
+    "original_prediction": "FAIL",
+    "hanging_prediction": "PASS",
+    "settled_prediction": "NOT_SETTLED",
+    "role": "07_larger_mug_still_swinging"
+  },
+  {
+    "file": "results/v2/videos/08_larger_mug_still_swinging.mp4",
+    "trial_id": "mug_scale_105/t033",
+    "outcome": "hanging_not_settled",
+    "original_prediction": "FAIL",
+    "hanging_prediction": "PASS",
+    "settled_prediction": "NOT_SETTLED",
+    "role": "08_larger_mug_still_swinging"
+  },
+  {
+    "file": "results/v2/videos/09_pole_lean_without_handle.mp4",
+    "trial_id": "shorter_x_peg/t005",
+    "outcome": "not_hanging_settled",
+    "original_prediction": "FAIL",
+    "hanging_prediction": "FAIL",
+    "settled_prediction": "SETTLED",
+    "role": "09_pole_lean_without_handle"
+  }
+]

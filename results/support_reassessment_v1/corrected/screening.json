@@ -1,0 +1,3213 @@
+{
+ "exp1__peg_scale_1.35": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.11137500000000002,
+   -0.099,
+   0.12671750000000004
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp1__peg_scale_1.35_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9555043414739212,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp1__nominal": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.11305000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp1__nominal_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9988734660920352,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp1__peg_dz_+0.010": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.12305000000000002
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp1__peg_dz_+0.010_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9983696152590612,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp1__peg_scale_0.67": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.055275000000000005,
+   -0.099,
+   0.10016350000000002
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp1__peg_scale_0.67_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.8200089888009016,
+    "share_base": 0.16846551889159692
+   }
+  ]
+ },
+ "exp1__peg_scale_1.20": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.099,
+   -0.099,
+   0.12086000000000002
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp1__peg_scale_1.20_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9823759143901666,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp1__peg_dz_+0.020": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.13305
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp1__peg_dz_+0.020_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9984970164356295,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp1__peg_angle_-8": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.076262406078689,
+   -0.099,
+   0.12415174891356376
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp1__peg_angle_-8_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9653949134382537,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp1__peg_angle_-15": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0695819969575947,
+   -0.099,
+   0.13307197473754606
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp1__peg_angle_-15_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 1.000236861657839,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp1__trunk_r_0.025": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.11305000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp1__trunk_r_0.025_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9624584301191934,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp1__trunk_r_0.050": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.11305000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp1__trunk_r_0.050_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 1.0304571331348302,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp1__peg_angle_+8": {
+  "found": true,
+  "t": 0.65,
+  "yaw": 0.0,
+  "position": [
+   0.10297397531161012,
+   -0.099,
+   0.10613149402881711
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp1__peg_angle_+8_01.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.14090511029290487,
+    "share_base": 0.8744848455056629
+   },
+   {
+    "t": 0.65,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.7869742974013079,
+    "share_base": 0.20449051070213095
+   }
+  ]
+ },
+ "exp1__long_peg_thin_trunk": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.10477500000000001,
+   -0.099,
+   0.12359350000000002
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp1__long_peg_thin_trunk_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9607114325477064,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp1__peg_dz_-0.020": {
+  "found": true,
+  "t": 0.85,
+  "yaw": 0.0,
+  "position": [
+   0.1275,
+   -0.099,
+   0.11435000000000003
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp1__peg_dz_-0.020_03.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.48527425351240266,
+    "share_base": 0.5390564371578759
+   },
+   {
+    "t": 0.65,
+    "yaw": 0.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.4909092895113947,
+    "share_base": 0.5336519430399052
+   },
+   {
+    "t": 0.75,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.20994353604113722,
+    "share_base": 0.7434066450784449
+   },
+   {
+    "t": 0.85,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9547227191583321,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp1__raised_peg_thick_trunk": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.13305
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp1__raised_peg_thick_trunk_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 1.0209768594489324,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp1__trunk_r_0.060": {
+  "found": true,
+  "t": 0.65,
+  "yaw": 0.0,
+  "position": [
+   0.0975,
+   -0.099,
+   0.12015
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp1__trunk_r_0.060_01.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": false,
+    "share_handle_peg": 1.0050244724208421,
+    "share_base": 0.0
+   },
+   {
+    "t": 0.65,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 1.005888601156119,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp1__peg_dz_+0.030": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.14305
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp1__peg_dz_+0.030_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9984970592996596,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp1__trunk_bulge_0.060": {
+  "found": true,
+  "t": 0.65,
+  "yaw": 0.0,
+  "position": [
+   0.0975,
+   -0.099,
+   0.12015
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp1__trunk_bulge_0.060_01.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": false,
+    "share_handle_peg": 1.0555123489434983,
+    "share_base": 0.0
+   },
+   {
+    "t": 0.65,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9600472949693318,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp1__peg_dz_-0.010": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.10305
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp1__peg_dz_-0.010_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.8120374628833048,
+    "share_base": 0.17325319351985433
+   }
+  ]
+ },
+ "exp2__hold_dz_+0.018": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.13105
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp2__hold_dz_+0.018_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.99838046756474,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp2__hold_dz_+0.012": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.12505000000000002
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp2__hold_dz_+0.012_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9984984442810854,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp2__hold_dz_+0.035": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.14805000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp2__hold_dz_+0.035_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9985008385138574,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp1__peg_angle_+15": {
+  "found": true,
+  "t": 0.85,
+  "yaw": 0.0,
+  "position": [
+   0.13877527222379335,
+   -0.099,
+   0.09929419536597389
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp1__peg_angle_+15_03.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.5893908458202691,
+    "share_base": 0.4772332897995796
+   },
+   {
+    "t": 0.65,
+    "yaw": 0.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.3066202278779287,
+    "share_base": 0.686262981505182
+   },
+   {
+    "t": 0.75,
+    "yaw": 0.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.43908922691441854,
+    "share_base": 0.5622162848743545
+   },
+   {
+    "t": 0.85,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.6917933162968192,
+    "share_base": 0.3082068523501826
+   }
+  ]
+ },
+ "exp2__hold_dz_-0.030": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.08305000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp2__hold_dz_-0.030_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": false,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.666880779723505,
+    "share_base": 0.38300360048769766
+   }
+  ]
+ },
+ "exp1__short_peg_thick_trunk": {
+  "found": true,
+  "t": 0.85,
+  "yaw": 0.0,
+  "position": [
+   0.08925,
+   -0.099,
+   0.11624499999999999
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp1__short_peg_thick_trunk_03.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": false,
+    "share_handle_peg": 0.9856636851590186,
+    "share_base": 0.0
+   },
+   {
+    "t": 0.65,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": false,
+    "share_handle_peg": 0.9974762619752597,
+    "share_base": 0.0
+   },
+   {
+    "t": 0.75,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": false,
+    "share_handle_peg": 0.9935598023928456,
+    "share_base": 0.0
+   },
+   {
+    "t": 0.85,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9841873892535377,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp2__hold_scale_1.10": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.09075000000000001,
+   -0.099,
+   0.11695500000000003
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp2__hold_scale_1.10_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9750038213780353,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp2__hold_scale_0.60": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0495,
+   -0.099,
+   0.09743000000000002
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp2__hold_scale_0.60_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 1.0580818150939062,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp2__hold_scale_0.90": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.07425000000000001,
+   -0.099,
+   0.10914500000000002
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp2__hold_scale_0.90_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 1.0139001299426322,
+    "share_base": 0.0046515973984940515
+   }
+  ]
+ },
+ "exp2__hold_scale_1.45": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.11962500000000001,
+   -0.099,
+   0.13062250000000003
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp2__hold_scale_1.45_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.951320769754234,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp2__hold_scale_1.25": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.10312500000000001,
+   -0.099,
+   0.12281250000000002
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp2__hold_scale_1.25_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.985974433131489,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp2__hold_dz_-0.012": {
+  "found": true,
+  "t": 0.65,
+  "yaw": 0.0,
+  "position": [
+   0.0975,
+   -0.099,
+   0.10815
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp2__hold_dz_-0.012_01.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.10455648112958452,
+    "share_base": 0.9139835130123917
+   },
+   {
+    "t": 0.65,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.8115825248088658,
+    "share_base": 0.17050920743689885
+   }
+  ]
+ },
+ "exp2__hold_angle_-5": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.07878263083827296,
+   -0.099,
+   0.12009175173716449
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp2__hold_angle_-5_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9746359077956932,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp2__hold_angle_-18": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.06639504896400847,
+   -0.099,
+   0.13663265899725896
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp2__hold_angle_-18_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9997790094596545,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp2__hold_angle_-12": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.07257822553410546,
+   -0.099,
+   0.1293493783011203
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp2__hold_angle_-12_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 1.0004264053847778,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp2__hold_angle_+5": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.08558949434686508,
+   -0.099,
+   0.10571105418380086
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp2__hold_angle_+5_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9999788789789334,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp2__hold_trunk_0.022": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.11305000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp2__hold_trunk_0.022_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9861085235534074,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp1__peg_scale_0.80": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.066,
+   -0.099,
+   0.10524000000000003
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp1__peg_scale_0.80_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.6163616174682113,
+    "share_base": 0.35994749574244783
+   }
+  ]
+ },
+ "exp2__hold_angle_+18": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.09052927622469185,
+   -0.099,
+   0.08564485492539262
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp2__hold_angle_+18_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": false,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.7041970763197744,
+    "share_base": 0.3966645494394983
+   }
+  ]
+ },
+ "exp2__hold_scale_0.75": {
+  "found": true,
+  "t": 0.65,
+  "yaw": 0.0,
+  "position": [
+   0.073125,
+   -0.099,
+   0.10861250000000003
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp2__hold_scale_0.75_01.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.5423582990708284,
+    "share_base": 0.4375428855730808
+   },
+   {
+    "t": 0.65,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9053565618032242,
+    "share_base": 0.08861925421177724
+   }
+  ]
+ },
+ "exp2__hold_trunk_0.032": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.11305000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp2__hold_trunk_0.032_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9825831590518659,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp2__hold_trunk_0.042": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.11305000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp2__hold_trunk_0.042_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9986462840753094,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp2__hold_raised_tilt": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.08612989285848442,
+   -0.099,
+   0.11921248179454969
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp2__hold_raised_tilt_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.996118620751435,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp2__hold_long_thin": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.10725000000000001,
+   -0.099,
+   0.12476500000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp2__hold_long_thin_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.958743254104678,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp2__hold_bulge_0.055": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.11305000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp2__hold_bulge_0.055_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9550402021544525,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp2__hold_trunk_0.058": {
+  "found": true,
+  "t": 0.65,
+  "yaw": 0.0,
+  "position": [
+   0.0975,
+   -0.099,
+   0.12015
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp2__hold_trunk_0.058_01.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": false,
+    "share_handle_peg": 1.0051128720086735,
+    "share_base": 0.0
+   },
+   {
+    "t": 0.65,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 1.0045290275387888,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp3__cup_radius_0.070": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.11305000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__cup_radius_0.070_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9726029672767456,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp3__nominal": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.11305000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__nominal_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9988734660920352,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp3__cup_radius_0.082": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.11305000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__cup_radius_0.082_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9852505499575244,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp2__hold_trunk_0.070": {
+  "found": true,
+  "t": 0.75,
+  "yaw": 0.0,
+  "position": [
+   0.11249999999999999,
+   -0.099,
+   0.12725000000000003
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp2__hold_trunk_0.070_02.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": false,
+    "share_handle_peg": 1.027161755656051,
+    "share_base": 0.0
+   },
+   {
+    "t": 0.65,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": false,
+    "share_handle_peg": 0.9773902665718512,
+    "share_base": 0.0
+   },
+   {
+    "t": 0.75,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9897673359798701,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp2__hold_short_thick": {
+  "found": true,
+  "t": 0.65,
+  "yaw": 0.0,
+  "position": [
+   0.073125,
+   -0.099,
+   0.10861250000000003
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp2__hold_short_thick_01.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": false,
+    "share_handle_peg": 1.012673937880773,
+    "share_base": 0.0
+   },
+   {
+    "t": 0.65,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9876988751047102,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp2__hold_low_midtrunk": {
+  "found": true,
+  "t": 0.65,
+  "yaw": 0.0,
+  "position": [
+   0.0975,
+   -0.099,
+   0.10515
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp2__hold_low_midtrunk_01.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.1810428798762927,
+    "share_base": 0.808085135635785
+   },
+   {
+    "t": 0.65,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.953038848711563,
+    "share_base": 0.025241665568815488
+   }
+  ]
+ },
+ "exp3__cup_half_0.085": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.11305000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__cup_half_0.085_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.977735893855642,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp3__cup_half_0.125": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.11305000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__cup_half_0.125_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.7548260864316723,
+    "share_base": 0.21571219745222278
+   }
+  ]
+ },
+ "exp3__cup_dy_+0.004": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.11305000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__cup_dy_+0.004_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 1.0032185462616003,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp3__cup_dy_+0.010": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.11305000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__cup_dy_+0.010_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 1.0061508361201363,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp2__hold_angle_+10": {
+  "found": true,
+  "t": 0.95,
+  "yaw": 0.0,
+  "position": [
+   0.1520476743878741,
+   -0.099,
+   0.11568041762313586
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp2__hold_angle_+10_04.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.26148442324072046,
+    "share_base": 0.745406680232344
+   },
+   {
+    "t": 0.65,
+    "yaw": 0.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.2230679953816121,
+    "share_base": 0.7658602001614806
+   },
+   {
+    "t": 0.75,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.19761019777865577,
+    "share_base": 0.7499792331906495
+   },
+   {
+    "t": 0.85,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.32722153214069394,
+    "share_base": 0.5911639589473549
+   },
+   {
+    "t": 0.95,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.95090438353164,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp3__cup_dy_-0.006": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.11305000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__cup_dy_-0.006_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9741499730583912,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp3__cup_dz_+0.015": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.11305000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__cup_dz_+0.015_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9966283242395217,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp2__hold_tilt_long": {
+  "found": true,
+  "t": 0.85,
+  "yaw": 0.0,
+  "position": [
+   0.15644905443594412,
+   -0.099,
+   0.11688695602801613
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp2__hold_tilt_long_03.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.26617299457656235,
+    "share_base": 0.7240240171306136
+   },
+   {
+    "t": 0.65,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.19627610191773964,
+    "share_base": 0.7522249788933525
+   },
+   {
+    "t": 0.75,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.3624802823984945,
+    "share_base": 0.5564728678509898
+   },
+   {
+    "t": 0.85,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9601950536832329,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp3__cup_dz_-0.015": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.11305000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__cup_dz_-0.015_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.669396304304102,
+    "share_base": 0.3150706040168567
+   }
+  ]
+ },
+ "exp3__handle_dz_+0.015": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.09805
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__handle_dz_+0.015_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.6768097039205453,
+    "share_base": 0.3065072540724573
+   }
+  ]
+ },
+ "exp3__handle_dz_-0.015": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.12805
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__handle_dz_-0.015_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.996410640529319,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp3__handle_dz_-0.025": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.13805
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__handle_dz_-0.025_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9917738137272938,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp3__handle_extend_+0.010": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.10376190476190476,
+   0.11305000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__handle_extend_+0.010_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.987437096900715,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp3__opening_1.10": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.11245000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__opening_1.10_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9676440680427917,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp3__handle_extend_+0.015": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.10614285714285715,
+   0.11305000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__handle_extend_+0.015_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9787450918479631,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp3__opening_0.85": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.11395000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__opening_0.85_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.987021389712467,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp3__opening_1.20": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.11185000000000002
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__opening_1.20_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9884830777486031,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp3__handle_radius_0.012": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.11305000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__handle_radius_0.012_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9719581625152338,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp3__handle_radius_0.008": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.11305000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__handle_radius_0.008_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 1.004143398187082,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp3__cup_short_handle_out": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.10852380952380952,
+   0.11305000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__cup_short_handle_out_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9747894688078971,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp3__wide_opening_large_cup": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.11233000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__wide_opening_large_cup_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.8290954256938187,
+    "share_base": 0.157037266809415
+   }
+  ]
+ },
+ "exp3__cup_shift_thick": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.11305000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__cup_shift_thick_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 1.0023952154090354,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp3__cup_half_0.140": {
+  "found": true,
+  "t": 0.95,
+  "yaw": 0.0,
+  "position": [
+   0.1425,
+   -0.099,
+   0.14145000000000002
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__cup_half_0.140_04.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.49130187141153725,
+    "share_base": 0.5446876196848371
+   },
+   {
+    "t": 0.65,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.4042730601069119,
+    "share_base": 0.5854910779755771
+   },
+   {
+    "t": 0.75,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.13299693126858245,
+    "share_base": 0.8205946455433646
+   },
+   {
+    "t": 0.85,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.35405593880183484,
+    "share_base": 0.5456360207737455
+   },
+   {
+    "t": 0.95,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9548256819672724,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp3__handle_extend_+0.025": {
+  "found": true,
+  "t": 0.75,
+  "yaw": 0.0,
+  "position": [
+   0.11249999999999999,
+   -0.11090476190476191,
+   0.12725000000000003
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__handle_extend_+0.025_02.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.13257767288363728,
+    "share_base": 0.8609486647077627
+   },
+   {
+    "t": 0.65,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.1279136368583803,
+    "share_base": 0.7755366650076992
+   },
+   {
+    "t": 0.75,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.959305180782808,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp3__low_handle_high_cup": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.13305
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__low_handle_high_cup_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9950320841779494,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp3__thin_handle_narrow_cup": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.11305000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__thin_handle_narrow_cup_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9886295632344012,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp3__taller_cup_lower_handle": {
+  "found": true,
+  "t": 0.55,
+  "yaw": 0.0,
+  "position": [
+   0.0825,
+   -0.099,
+   0.12505
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__taller_cup_lower_handle_00.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9954525054757459,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp3__handle_dz_+0.025": {
+  "found": true,
+  "t": 0.95,
+  "yaw": 0.0,
+  "position": [
+   0.1425,
+   -0.099,
+   0.11645000000000003
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__handle_dz_+0.025_04.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.3127201678532708,
+    "share_base": 0.7077421314192055
+   },
+   {
+    "t": 0.65,
+    "yaw": 0.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.3033842401585535,
+    "share_base": 0.7104077044603782
+   },
+   {
+    "t": 0.75,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.1084610823430769,
+    "share_base": 0.8732106521153086
+   },
+   {
+    "t": 0.85,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.3524796051995019,
+    "share_base": 0.6124078152275111
+   },
+   {
+    "t": 0.95,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.775684889662579,
+    "share_base": 0.1865703248418746
+   }
+  ]
+ },
+ "exp1__angled_peg_thin_trunk": {
+  "found": false,
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.34003293128761347,
+    "share_base": 0.6496221236666081
+   },
+   {
+    "t": 0.65,
+    "yaw": 0.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.13861446551207532,
+    "share_base": 0.8563136650713478
+   },
+   {
+    "t": 0.75,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.08107362824225524,
+    "share_base": 0.9189223620706923
+   },
+   {
+    "t": 0.85,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.21681159751941464,
+    "share_base": 0.6724775576278237
+   },
+   {
+    "t": 0.95,
+    "yaw": 0.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.0,
+    "share_base": 0.0
+   },
+   {
+    "t": 0.55,
+    "yaw": -10.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.35003553618914024,
+    "share_base": 0.6398530287329582
+   },
+   {
+    "t": 0.65,
+    "yaw": -10.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.2126915537075285,
+    "share_base": 0.7776892161612264
+   },
+   {
+    "t": 0.75,
+    "yaw": -10.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.08005753908125308,
+    "share_base": 0.919944938850449
+   },
+   {
+    "t": 0.85,
+    "yaw": -10.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.42026601031790634,
+    "share_base": 0.5797294766882554
+   },
+   {
+    "t": 0.95,
+    "yaw": -10.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.0,
+    "share_base": 0.0
+   },
+   {
+    "t": 0.55,
+    "yaw": 10.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.3116957628850783,
+    "share_base": 0.6789570475151147
+   },
+   {
+    "t": 0.65,
+    "yaw": 10.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.24797272259004596,
+    "share_base": 0.7430126905335841
+   },
+   {
+    "t": 0.75,
+    "yaw": 10.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.08904050024066841,
+    "share_base": 0.9109448193795874
+   },
+   {
+    "t": 0.85,
+    "yaw": 10.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.3323761783065829,
+    "share_base": 0.5461261949032346
+   },
+   {
+    "t": 0.95,
+    "yaw": 10.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.0,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp2_demo__D2": {
+  "found": true,
+  "t": 0.85,
+  "yaw": 0.0,
+  "position": [
+   0.1275,
+   -0.099,
+   0.11635000000000004
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp2_demo__D2_03.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.4080827879573763,
+    "share_base": 0.6072344616377442
+   },
+   {
+    "t": 0.65,
+    "yaw": 0.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.32092124670218314,
+    "share_base": 0.6950334937592293
+   },
+   {
+    "t": 0.75,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.2617784716997751,
+    "share_base": 0.6896096045542996
+   },
+   {
+    "t": 0.85,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.9493479578879915,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp3__raised_handle_extended": {
+  "found": true,
+  "t": 0.85,
+  "yaw": 0.0,
+  "position": [
+   0.1275,
+   -0.10471428571428572,
+   0.11935000000000001
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__raised_handle_extended_03.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.39578796606111155,
+    "share_base": 0.5981302447605391
+   },
+   {
+    "t": 0.65,
+    "yaw": 0.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.14170641656975858,
+    "share_base": 0.8460041225851774
+   },
+   {
+    "t": 0.75,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.25102603293208087,
+    "share_base": 0.731249070592024
+   },
+   {
+    "t": 0.85,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.8141580052096562,
+    "share_base": 0.1449830742871896
+   }
+  ]
+ },
+ "exp3_demo__Dhandle": {
+  "found": true,
+  "t": 0.95,
+  "yaw": 0.0,
+  "position": [
+   0.1425,
+   -0.099,
+   0.11645000000000003
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3_demo__Dhandle_04.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.3127201678532708,
+    "share_base": 0.7077421314192055
+   },
+   {
+    "t": 0.65,
+    "yaw": 0.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.3033842401585535,
+    "share_base": 0.7104077044603782
+   },
+   {
+    "t": 0.75,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.1084610823430769,
+    "share_base": 0.8732106521153086
+   },
+   {
+    "t": 0.85,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.3524796051995019,
+    "share_base": 0.6124078152275111
+   },
+   {
+    "t": 0.95,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.775684889662579,
+    "share_base": 0.1865703248418746
+   }
+  ]
+ },
+ "exp3__handle_dz_+0.040": {
+  "found": true,
+  "t": 0.95,
+  "yaw": -10.0,
+  "position": [
+   0.12530883041097388,
+   -0.09749596754820859,
+   0.10145000000000001
+  ],
+  "quat": [
+   0.9961946980917455,
+   0.0,
+   0.0,
+   -0.08715574274765817
+  ],
+  "scene": "results/support_reassessment_v1/corrected/scenes/search_exp3__handle_dz_+0.040_09.xml",
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.5700405593017044,
+    "share_base": 0.46326874014655733
+   },
+   {
+    "t": 0.65,
+    "yaw": 0.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.5341200047231897,
+    "share_base": 0.4464886375834187
+   },
+   {
+    "t": 0.75,
+    "yaw": 0.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.165431158123735,
+    "share_base": 0.8190343504316814
+   },
+   {
+    "t": 0.85,
+    "yaw": 0.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.053413538927327184,
+    "share_base": 0.9517344925559014
+   },
+   {
+    "t": 0.95,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.3810567066815275,
+    "share_base": 0.5791680240610854
+   },
+   {
+    "t": 0.55,
+    "yaw": -10.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.5953095786499314,
+    "share_base": 0.43738892980237976
+   },
+   {
+    "t": 0.65,
+    "yaw": -10.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.5832905522121551,
+    "share_base": 0.44975756063873024
+   },
+   {
+    "t": 0.75,
+    "yaw": -10.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.1752347797057925,
+    "share_base": 0.8077751685396186
+   },
+   {
+    "t": 0.85,
+    "yaw": -10.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": true,
+    "share_handle_peg": 0.06832669430185262,
+    "share_base": 0.9328882822415421
+   },
+   {
+    "t": 0.95,
+    "yaw": -10.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": true,
+    "share_handle_peg": 0.6403252027992937,
+    "share_base": 0.31061881665007357
+   }
+  ]
+ },
+ "exp3__cup_radius_0.092": {
+  "found": false,
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": false,
+    "share_handle_peg": 0.38371982897840834,
+    "share_base": 0.5876189577489512
+   },
+   {
+    "t": 0.65,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": false,
+    "share_handle_peg": 0.9779531582312038,
+    "share_base": 0.0
+   },
+   {
+    "t": 0.75,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": false,
+    "share_handle_peg": 0.9679688201340142,
+    "share_base": 0.0
+   },
+   {
+    "t": 0.85,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": false,
+    "share_handle_peg": 0.9576976326125508,
+    "share_base": 0.0
+   },
+   {
+    "t": 0.95,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": false,
+    "share_handle_peg": 0.9381461093454755,
+    "share_base": 0.0
+   },
+   {
+    "t": 0.55,
+    "yaw": -10.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": false,
+    "share_handle_peg": 0.6996190694841021,
+    "share_base": 0.2727822256041485
+   },
+   {
+    "t": 0.65,
+    "yaw": -10.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": false,
+    "share_handle_peg": 0.9724461743276325,
+    "share_base": 0.0
+   },
+   {
+    "t": 0.75,
+    "yaw": -10.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": false,
+    "share_handle_peg": 0.9562310810057559,
+    "share_base": 0.0
+   },
+   {
+    "t": 0.85,
+    "yaw": -10.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": false,
+    "share_handle_peg": 0.9375173020898377,
+    "share_base": 0.0
+   },
+   {
+    "t": 0.95,
+    "yaw": -10.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": false,
+    "share_handle_peg": 0.0,
+    "share_base": 0.0
+   },
+   {
+    "t": 0.55,
+    "yaw": 10.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": false,
+    "share_handle_peg": 0.3226113935698204,
+    "share_base": 0.6515688554260448
+   },
+   {
+    "t": 0.65,
+    "yaw": 10.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": false,
+    "share_handle_peg": 0.9821966792021012,
+    "share_base": 0.0
+   },
+   {
+    "t": 0.75,
+    "yaw": 10.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": false,
+    "share_handle_peg": 0.9741031381338839,
+    "share_base": 0.0
+   },
+   {
+    "t": 0.85,
+    "yaw": 10.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": false,
+    "share_handle_peg": 0.9669294008439714,
+    "share_base": 0.0
+   },
+   {
+    "t": 0.95,
+    "yaw": 10.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": false,
+    "share_handle_peg": 0.9503734225569193,
+    "share_base": 0.0
+   }
+  ]
+ },
+ "exp3__cup092_handle_up": {
+  "found": false,
+  "tried": [
+   {
+    "t": 0.55,
+    "yaw": 0.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": false,
+    "share_handle_peg": 0.5359619800847158,
+    "share_base": 0.5741248022806662
+   },
+   {
+    "t": 0.65,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": false,
+    "share_handle_peg": 0.5773707794490202,
+    "share_base": 0.5651414484390664
+   },
+   {
+    "t": 0.75,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": true,
+    "within_tolerance": false,
+    "share_handle_peg": 0.611211456217959,
+    "share_base": 0.6064656584302499
+   },
+   {
+    "t": 0.85,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": false,
+    "share_handle_peg": 0.3598093224842177,
+    "share_base": 0.6446741782571026
+   },
+   {
+    "t": 0.95,
+    "yaw": 0.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": false,
+    "share_handle_peg": 0.07790290465819162,
+    "share_base": 0.9230040933612307
+   },
+   {
+    "t": 0.55,
+    "yaw": -10.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": false,
+    "share_handle_peg": 0.5514254135532369,
+    "share_base": 0.5690628155267349
+   },
+   {
+    "t": 0.65,
+    "yaw": -10.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": false,
+    "share_handle_peg": 0.5878855363958064,
+    "share_base": 0.564742454973999
+   },
+   {
+    "t": 0.75,
+    "yaw": -10.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": false,
+    "share_handle_peg": 0.5983665005944107,
+    "share_base": 0.6093770667850685
+   },
+   {
+    "t": 0.85,
+    "yaw": -10.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": false,
+    "share_handle_peg": 0.37215075425243377,
+    "share_base": 0.7206496235921225
+   },
+   {
+    "t": 0.95,
+    "yaw": -10.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": false,
+    "share_handle_peg": 0.0,
+    "share_base": 0.0
+   },
+   {
+    "t": 0.55,
+    "yaw": 10.0,
+    "original_hanging": false,
+    "support_hanging": false,
+    "within_tolerance": false,
+    "share_handle_peg": 0.5161876716776506,
+    "share_base": 0.5812541628045214
+   },
+   {
+    "t": 0.65,
+    "yaw": 10.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": false,
+    "share_handle_peg": 0.5681006225608517,
+    "share_base": 0.5667609747081941
+   },
+   {
+    "t": 0.75,
+    "yaw": 10.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": false,
+    "share_handle_peg": 0.34033189070661857,
+    "share_base": 0.7063535265237136
+   },
+   {
+    "t": 0.85,
+    "yaw": 10.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": false,
+    "share_handle_peg": 0.3228330231322493,
+    "share_base": 0.6907740234125638
+   },
+   {
+    "t": 0.95,
+    "yaw": 10.0,
+    "original_hanging": true,
+    "support_hanging": false,
+    "within_tolerance": false,
+    "share_handle_peg": 0.4021817143221402,
+    "share_base": 0.6976100092328861
+   }
+  ]
+ }
+}

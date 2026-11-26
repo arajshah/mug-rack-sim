@@ -1,0 +1,200 @@
+[
+  {
+    "name": "nominal",
+    "family": "nominal",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "peg_dz_-0.020",
+    "family": "peg_height",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 0.0,
+    "peg_dz": -0.02,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "peg_dz_-0.010",
+    "family": "peg_height",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 0.0,
+    "peg_dz": -0.01,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "peg_dz_+0.010",
+    "family": "peg_height",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.01,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "peg_dz_+0.020",
+    "family": "peg_height",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.02,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "peg_dz_+0.030",
+    "family": "peg_height",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.03,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "peg_scale_0.67",
+    "family": "peg_length",
+    "peg_length_scale": 0.67,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "peg_scale_0.80",
+    "family": "peg_length",
+    "peg_length_scale": 0.8,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "peg_scale_1.20",
+    "family": "peg_length",
+    "peg_length_scale": 1.2,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "peg_scale_1.35",
+    "family": "peg_length",
+    "peg_length_scale": 1.35,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "peg_angle_-15",
+    "family": "peg_angle",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": -15.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "peg_angle_-8",
+    "family": "peg_angle",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": -8.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "peg_angle_+8",
+    "family": "peg_angle",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 8.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "peg_angle_+15",
+    "family": "peg_angle",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 15.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "trunk_r_0.025",
+    "family": "trunk_radius",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.025,
+    "bulge_radius": null
+  },
+  {
+    "name": "trunk_r_0.050",
+    "family": "trunk_radius",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.05,
+    "bulge_radius": null
+  },
+  {
+    "name": "trunk_r_0.060",
+    "family": "trunk_radius",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.06,
+    "bulge_radius": null
+  },
+  {
+    "name": "trunk_bulge_0.060",
+    "family": "trunk_bulge",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.0375,
+    "bulge_radius": 0.06
+  },
+  {
+    "name": "long_peg_thin_trunk",
+    "family": "combined",
+    "peg_length_scale": 1.27,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.025,
+    "bulge_radius": null
+  },
+  {
+    "name": "short_peg_thick_trunk",
+    "family": "combined",
+    "peg_length_scale": 0.7,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.055,
+    "bulge_radius": null
+  },
+  {
+    "name": "raised_peg_thick_trunk",
+    "family": "combined",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.02,
+    "pole_radius": 0.055,
+    "bulge_radius": null
+  },
+  {
+    "name": "angled_peg_thin_trunk",
+    "family": "combined",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 12.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.028,
+    "bulge_radius": null
+  }
+]

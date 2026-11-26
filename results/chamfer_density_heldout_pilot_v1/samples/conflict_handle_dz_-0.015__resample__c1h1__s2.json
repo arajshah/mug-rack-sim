@@ -1,0 +1,20 @@
+{
+ "sample_id": "conflict_handle_dz_-0.015__resample__c1h1__s2",
+ "geometry": "conflict_handle_dz_-0.015",
+ "kind": "lowered_handle",
+ "mug": "handle_dz_-0.015",
+ "rack": {
+  "name": "nominal",
+  "family": "nominal",
+  "peg_length_scale": 1.0,
+  "peg_angle_deg": 0.0,
+  "peg_dz": 0.0,
+  "pole_radius": 0.0375,
+  "bulge_radius": null
+ },
+ "ratio": "1:1",
+ "n_cup": 48,
+ "n_handle": 48,
+ "unique_cup": 48,
+ "unique_handle": 48
+}

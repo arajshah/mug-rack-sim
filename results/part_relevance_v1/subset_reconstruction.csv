@@ -1,0 +1,16 @@
+subset,status,n_pairs,min_singular_m,lost_correspondences,missing,translation_m,rotation_deg,official_pose_distance,icp_spread,rank,selected,tied_with_best
+cup-peg,ok,"{""cup-peg"": 59}",0.066418439,"{""cup-peg"": 0}",,1.8670654e-16,0,1.8670654e-16,3.1875017,1,True,True
+cup-peg+cup-trunk,ok,"{""cup-peg"": 59, ""cup-trunk"": 45}",0.020423153,"{""cup-peg"": 0, ""cup-trunk"": 0}",,8.8404885e-16,0,8.8404885e-16,3.173729,2,False,True
+cup-trunk,ok,"{""cup-trunk"": 45}",0.020423153,"{""cup-trunk"": 0}",,1.210315e-15,1.7075473e-06,2.9802324e-08,3.1875017,7,False,True
+handle-peg,ok,"{""handle-peg"": 51}",0.0625,"{""handle-peg"": 0}",,4.0269505e-16,0,4.0269505e-16,3.3764742,3,False,True
+handle-peg+cup-peg,ok,"{""handle-peg"": 51, ""cup-peg"": 59}",0.0625,"{""handle-peg"": 0, ""cup-peg"": 0}",,5.4052157e-16,0,5.4052157e-16,2.585817,4,False,True
+handle-peg+cup-peg+cup-trunk,ok,"{""handle-peg"": 51, ""cup-peg"": 59, ""cup-trunk"": 45}",0.020423153,"{""handle-peg"": 0, ""cup-peg"": 0, ""cup-trunk"": 0}",,1.135013e-15,0,1.135013e-15,2.7813172,5,False,True
+handle-peg+cup-trunk,ok,"{""handle-peg"": 51, ""cup-trunk"": 45}",0.020423153,"{""handle-peg"": 0, ""cup-trunk"": 0}",,1.1141193e-15,0,1.1141193e-15,2.585817,6,False,True
+handle-peg+handle-trunk,no_interaction_points,0,,,handle-trunk,,,,,,False,False
+handle-peg+handle-trunk+cup-peg,no_interaction_points,0,,,handle-trunk,,,,,,False,False
+handle-peg+handle-trunk+cup-peg+cup-trunk,no_interaction_points,0,,,handle-trunk,,,,,,False,False
+handle-peg+handle-trunk+cup-trunk,no_interaction_points,0,,,handle-trunk,,,,,,False,False
+handle-trunk,no_interaction_points,0,,,handle-trunk,,,,,,False,False
+handle-trunk+cup-peg,no_interaction_points,0,,,handle-trunk,,,,,,False,False
+handle-trunk+cup-peg+cup-trunk,no_interaction_points,0,,,handle-trunk,,,,,,False,False
+handle-trunk+cup-trunk,no_interaction_points,0,,,handle-trunk,,,,,,False,False

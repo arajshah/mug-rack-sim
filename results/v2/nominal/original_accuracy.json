@@ -1,0 +1,42 @@
+{
+  "n_predictions": 40,
+  "n_scored": 40,
+  "n_unlabeled": 0,
+  "n_ambiguous": 0,
+  "n_invalid": 0,
+  "unlabeled_trial_ids": [],
+  "ambiguous": [],
+  "invalid": [],
+  "counts": {
+    "TP": 23,
+    "FP": 0,
+    "FN": 0,
+    "TN": 17
+  },
+  "accuracy": 1.0,
+  "precision_success": 1.0,
+  "recall_success": 1.0,
+  "false_positives": 0,
+  "false_negatives": 0,
+  "confusion_matrix": {
+    "rows": [
+      "SUCCESS",
+      "FAILURE"
+    ],
+    "columns": [
+      "PASS",
+      "FAIL"
+    ],
+    "values": [
+      [
+        23,
+        0
+      ],
+      [
+        0,
+        17
+      ]
+    ]
+  },
+  "accuracy_reported": true
+}

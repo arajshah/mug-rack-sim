@@ -1,0 +1,30 @@
+trial_id,label,reviewer,notes,evidence
+longer_x_peg/t000,SUCCESS,offscreen-render review,"Final frames show a tilted hang on a peg, off the floor.",results/geometry/longer_x_peg/review/t000.png
+longer_x_peg/t001,FAILURE,offscreen-render review,Mug is on the floor and not hanging from a peg.,results/geometry/longer_x_peg/review/t001.png
+longer_x_peg/t029,SUCCESS,offscreen-render review,"With the longer peg the mug ends hanging, off the floor. On the original peg this pose was on the floor.",results/geometry/longer_x_peg/review/t029.png
+longer_x_peg/t030,SUCCESS,offscreen-render review,"With the longer peg the mug ends hanging, off the floor.",results/geometry/longer_x_peg/review/t030.png
+longer_x_peg/t031,SUCCESS,offscreen-render review,"With the longer peg the mug ends hanging, off the floor.",results/geometry/longer_x_peg/review/t031.png
+shorter_x_peg/t000,FAILURE,offscreen-render review,Mug is on its side on the floor. The short peg does not hold it.,results/geometry/shorter_x_peg/review/t000.png
+shorter_x_peg/t001,FAILURE,offscreen-render review,Mug is on the floor and not hanging from a peg.,results/geometry/shorter_x_peg/review/t001.png
+shorter_x_peg/t002,SUCCESS,offscreen-render review,Mug still hangs on the shortened peg; the handle stays on the hook and the body is off the floor.,results/geometry/shorter_x_peg/review/t002.png
+shorter_x_peg/t004,FAILURE,offscreen-render review,Mug is on the floor and not hanging from a peg.,results/geometry/shorter_x_peg/review/t004.png
+shorter_x_peg/t005,FAILURE,offscreen-render review,"Close-up shows the peg beside the handle, not through it. The mug leans on the pole and is not hanging.",results/geometry/shorter_x_peg/review/t005.png; results/geometry/shorter_x_peg/review/t005_close.png
+shorter_x_peg/t008,FAILURE,offscreen-render review,Mug is on the floor and not hanging from a peg.,results/geometry/shorter_x_peg/review/t008.png
+shorter_x_peg/t010,FAILURE,offscreen-render review,Mug is on the floor and not hanging from a peg.,results/geometry/shorter_x_peg/review/t010.png
+shorter_x_peg/t026,FAILURE,offscreen-render review,Mug is on the floor and not hanging from a peg.,results/geometry/shorter_x_peg/review/t026.png
+shorter_x_peg/t027,FAILURE,offscreen-render review,Mug is on the floor and not hanging from a peg.,results/geometry/shorter_x_peg/review/t027.png
+shorter_x_peg/t028,FAILURE,offscreen-render review,Mug is on the floor and not hanging from a peg.,results/geometry/shorter_x_peg/review/t028.png
+shorter_x_peg/t032,FAILURE,offscreen-render review,Mug is on the floor and not hanging from a peg.,results/geometry/shorter_x_peg/review/t032.png
+shorter_x_peg/t034,FAILURE,offscreen-render review,Mug is on the floor and not hanging from a peg.,results/geometry/shorter_x_peg/review/t034.png
+shorter_x_peg/t035,FAILURE,offscreen-render review,Mug is on the floor and not hanging from a peg.,results/geometry/shorter_x_peg/review/t035.png
+shorter_x_peg/t036,FAILURE,offscreen-render review,Mug is on the floor and not hanging from a peg.,results/geometry/shorter_x_peg/review/t036.png
+shorter_x_peg/t038,FAILURE,offscreen-render review,Mug is on the floor and not hanging from a peg.,results/geometry/shorter_x_peg/review/t038.png
+shorter_x_peg/t039,FAILURE,offscreen-render review,Mug is on the floor and not hanging from a peg.,results/geometry/shorter_x_peg/review/t039.png
+raised_x_peg/t000,SUCCESS,offscreen-render review,"Mug hangs on the raised peg, off the floor.",results/geometry/raised_x_peg/review/t000.png
+raised_x_peg/t001,FAILURE,offscreen-render review,Mug is on the floor and not hanging from a peg.,results/geometry/raised_x_peg/review/t001.png
+mug_scale_105/t000,SUCCESS,offscreen-render review,"Final frames show a tilted hang on a peg, off the floor.",results/geometry/mug_scale_105/review/t000.png
+mug_scale_105/t001,FAILURE,offscreen-render review,Mug is on the floor and not hanging from a peg.,results/geometry/mug_scale_105/review/t001.png
+mug_scale_105/t008,SUCCESS,offscreen-render review,Close-up shows the peg through the handle and the mug off the floor. It is still swinging at 15 s.,results/geometry/mug_scale_105/review/t008.png; results/geometry/mug_scale_105/review/t008_close.png
+mug_scale_105/t033,SUCCESS,offscreen-render review,Close-up shows the peg through the handle and the mug off the floor. It is still swinging at 15 s.,results/geometry/mug_scale_105/review/t033.png; results/geometry/mug_scale_105/review/t033_close.png
+thicker_pole/t000,SUCCESS,offscreen-render review,Mug hangs with the handle on the peg and the body against the thicker pole.,results/geometry/thicker_pole/review/t000.png
+thicker_pole/t001,FAILURE,offscreen-render review,Mug is on the floor and not hanging from a peg.,results/geometry/thicker_pole/review/t001.png

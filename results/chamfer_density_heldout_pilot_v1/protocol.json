@@ -1,0 +1,438 @@
+{
+ "n_alignments": 36,
+ "methods": [
+  "original",
+  "part",
+  "squared_part"
+ ],
+ "ratios_cup_to_handle": [
+  "1:5",
+  "1:1",
+  "5:1"
+ ],
+ "mode": "resample",
+ "seed": 2,
+ "base_points": 48,
+ "optimizer": "Adam lr 0.01, 100 steps, 15 angles x 12 batches, seed 1234, train_scales True, scale discarded",
+ "reference_pose_for_error": "T_HP. Compatible geometries have T_HP equal to T_CP.",
+ "admissible": "capability True and (no initial contact, or initial_min_dist_m >= -0.004)",
+ "thresholds": {
+  "min_peg_contact_fraction": 0.2,
+  "max_floor_contact_fraction": 0.05,
+  "min_height_m_original_detector_only": 0.05,
+  "settle_window_s": 0.6,
+  "rollout_s": 15.0,
+  "max_settle_drop_m": 0.05,
+  "max_settle_slide_m": 0.04,
+  "min_peg_necessary_drop_m": 0.03,
+  "max_penetration_m": -0.004
+ },
+ "leakage_audit": {
+  "development_conditions": [
+   "compatible_nominal",
+   "conflict_cup_radius_0.082",
+   "conflict_handle_dz_+0.025",
+   "conflict_low_handle_high_cup"
+  ],
+  "development_cloud_count_matching_dev_conditions": 540,
+  "pilot_names_found_in_development_runs": []
+ },
+ "geometries": [
+  {
+   "name": "compatible_peg_dz_+0.018",
+   "kind": "compatible",
+   "why": "First section-8 candidate with HP and CP within 2 mm and 1 degree: peg height +18 mm, nominal mug.",
+   "mug": {
+    "name": "nominal",
+    "family": "nominal",
+    "cup_radius": 0.076,
+    "cup_half_height": 0.105,
+    "cup_center": [
+     0.0,
+     0.0,
+     0.107
+    ],
+    "handle_dz": 0.0,
+    "handle_extend": 0.0,
+    "opening_scale": 1.0,
+    "handle_radius": 0.01,
+    "inertia_mode": "scaled",
+    "mass": 0.35000000000000003,
+    "com": [
+     0.0,
+     0.002033927189304265,
+     0.10723087340705584
+    ],
+    "diaginertia": [
+     0.0018444947987154164,
+     0.001768050039376554,
+     0.0010682474878228776
+    ],
+    "inertia_offdiag_max": 8.683444189822729e-06,
+    "capsules": [
+     [
+      [
+       0.0,
+       0.069,
+       0.063
+      ],
+      [
+       0.0,
+       0.114,
+       0.078
+      ]
+     ],
+     [
+      [
+       0.0,
+       0.114,
+       0.078
+      ],
+      [
+       0.0,
+       0.132,
+       0.133
+      ]
+     ],
+     [
+      [
+       0.0,
+       0.132,
+       0.133
+      ],
+      [
+       0.0,
+       0.105,
+       0.165
+      ]
+     ],
+     [
+      [
+       0.0,
+       0.105,
+       0.165
+      ],
+      [
+       0.0,
+       0.069,
+       0.165
+      ]
+     ]
+    ]
+   },
+   "rack": {
+    "name": "peg_dz_+0.018",
+    "family": "peg_height",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.018,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+   },
+   "hp_vs_cp_translation_m": 1.2604362780898647e-15,
+   "hp_vs_cp_rotation_deg": 1.7075472925031877e-06,
+   "hp_minus_cp_translation_m": [
+    1.2351231148954867e-15,
+    2.498001805406602e-16,
+    -2.7755575615628914e-17
+   ]
+  },
+  {
+   "name": "conflict_handle_dz_+0.015",
+   "kind": "raised_handle",
+   "why": "Catalog handle offset +15 mm. The development conflict used +25 mm, so this cloud is not in the 720.",
+   "mug": {
+    "name": "handle_dz_+0.015",
+    "family": "handle_height",
+    "cup_radius": 0.076,
+    "cup_half_height": 0.105,
+    "cup_center": [
+     0.0,
+     0.0,
+     0.107
+    ],
+    "handle_dz": 0.015,
+    "handle_extend": 0.0,
+    "opening_scale": 1.0,
+    "handle_radius": 0.01,
+    "inertia_mode": "scaled",
+    "mass": 0.35000000000000003,
+    "com": [
+     0.0,
+     0.002033927189304265,
+     0.10751775458367899
+    ],
+    "diaginertia": [
+     0.001848349927119182,
+     0.0017719051677803196,
+     0.0010682474878228776
+    ],
+    "inertia_offdiag_max": 1.9157338534838417e-05,
+    "capsules": [
+     [
+      [
+       0.0,
+       0.069,
+       0.078
+      ],
+      [
+       0.0,
+       0.114,
+       0.093
+      ]
+     ],
+     [
+      [
+       0.0,
+       0.114,
+       0.093
+      ],
+      [
+       0.0,
+       0.132,
+       0.14800000000000002
+      ]
+     ],
+     [
+      [
+       0.0,
+       0.132,
+       0.14800000000000002
+      ],
+      [
+       0.0,
+       0.105,
+       0.18
+      ]
+     ],
+     [
+      [
+       0.0,
+       0.105,
+       0.18
+      ],
+      [
+       0.0,
+       0.069,
+       0.18
+      ]
+     ]
+    ]
+   },
+   "rack": {
+    "name": "nominal",
+    "family": "nominal",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+   },
+   "hp_vs_cp_translation_m": 0.015000000000000097,
+   "hp_vs_cp_rotation_deg": 0.0,
+   "hp_minus_cp_translation_m": [
+    9.43689570931383e-16,
+    1.5265566588595902e-16,
+    -0.015000000000000097
+   ]
+  },
+  {
+   "name": "conflict_handle_dz_-0.015",
+   "kind": "lowered_handle",
+   "why": "Catalog handle offset -15 mm, the opposite direction at the same magnitude.",
+   "mug": {
+    "name": "handle_dz_-0.015",
+    "family": "handle_height",
+    "cup_radius": 0.076,
+    "cup_half_height": 0.105,
+    "cup_center": [
+     0.0,
+     0.0,
+     0.107
+    ],
+    "handle_dz": -0.015,
+    "handle_extend": 0.0,
+    "opening_scale": 1.0,
+    "handle_radius": 0.01,
+    "inertia_mode": "scaled",
+    "mass": 0.35000000000000003,
+    "com": [
+     0.0,
+     0.002033927189304265,
+     0.1069439922304327
+    ],
+    "diaginertia": [
+     0.001843594312099543,
+     0.0017671495527606807,
+     0.0010682474878228776
+    ],
+    "inertia_offdiag_max": 1.79045015519297e-06,
+    "capsules": [
+     [
+      [
+       0.0,
+       0.069,
+       0.048
+      ],
+      [
+       0.0,
+       0.114,
+       0.063
+      ]
+     ],
+     [
+      [
+       0.0,
+       0.114,
+       0.063
+      ],
+      [
+       0.0,
+       0.132,
+       0.11800000000000001
+      ]
+     ],
+     [
+      [
+       0.0,
+       0.132,
+       0.11800000000000001
+      ],
+      [
+       0.0,
+       0.105,
+       0.15000000000000002
+      ]
+     ],
+     [
+      [
+       0.0,
+       0.105,
+       0.15000000000000002
+      ],
+      [
+       0.0,
+       0.069,
+       0.15000000000000002
+      ]
+     ]
+    ]
+   },
+   "rack": {
+    "name": "nominal",
+    "family": "nominal",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+   },
+   "hp_vs_cp_translation_m": 0.014999999999999958,
+   "hp_vs_cp_rotation_deg": 0.0,
+   "hp_minus_cp_translation_m": [
+    0.0,
+    1.8041124150158794e-16,
+    0.014999999999999958
+   ]
+  },
+  {
+   "name": "combined_cup_dy_-0.006_peg_dz_-0.015",
+   "kind": "combined",
+   "why": "Section-8 combined pair: cup shifted -6 mm in y and peg lowered 15 mm. Both differ from nominal.",
+   "mug": {
+    "name": "cup_dy_-0.006",
+    "family": "cup_shift",
+    "cup_radius": 0.076,
+    "cup_half_height": 0.105,
+    "cup_center": [
+     0.0,
+     -0.006,
+     0.107
+    ],
+    "handle_dz": 0.0,
+    "handle_extend": 0.0,
+    "opening_scale": 1.0,
+    "handle_radius": 0.01,
+    "inertia_mode": "scaled",
+    "mass": 0.35000000000000003,
+    "com": [
+     0.0,
+     -0.0038513203400464767,
+     0.10723087340705584
+    ],
+    "diaginertia": [
+     0.0018531102855344603,
+     0.001768050039376554,
+     0.001076862974641922
+    ],
+    "inertia_offdiag_max": 9.15900569178659e-06,
+    "capsules": [
+     [
+      [
+       0.0,
+       0.069,
+       0.063
+      ],
+      [
+       0.0,
+       0.114,
+       0.078
+      ]
+     ],
+     [
+      [
+       0.0,
+       0.114,
+       0.078
+      ],
+      [
+       0.0,
+       0.132,
+       0.133
+      ]
+     ],
+     [
+      [
+       0.0,
+       0.132,
+       0.133
+      ],
+      [
+       0.0,
+       0.105,
+       0.165
+      ]
+     ],
+     [
+      [
+       0.0,
+       0.105,
+       0.165
+      ],
+      [
+       0.0,
+       0.069,
+       0.165
+      ]
+     ]
+    ]
+   },
+   "rack": {
+    "name": "peg_dz_-0.015",
+    "family": "peg_height",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 0.0,
+    "peg_dz": -0.015,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+   },
+   "hp_vs_cp_translation_m": 0.005999999999999825,
+   "hp_vs_cp_rotation_deg": 0.0,
+   "hp_minus_cp_translation_m": [
+    0.0,
+    -0.005999999999999825,
+    -8.465450562766819e-16
+   ]
+  }
+ ]
+}

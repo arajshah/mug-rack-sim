@@ -1,0 +1,30 @@
+[
+  {
+    "file": "results/part_relevance_v2/videos/01_single_demo_choice_succeeds.mp4",
+    "geometry": "hold_dz_+0.035",
+    "subset": "cup-peg",
+    "transfer_success": "True",
+    "reason": ""
+  },
+  {
+    "file": "results/part_relevance_v2/videos/02_tied_on_one_demo_fails_when_peg_rises.mp4",
+    "geometry": "hold_dz_+0.035",
+    "subset": "cup-trunk",
+    "transfer_success": "False",
+    "reason": "excessive_penetration"
+  },
+  {
+    "file": "results/part_relevance_v2/videos/03_handle_peg_on_thick_trunk.mp4",
+    "geometry": "hold_trunk_0.070",
+    "subset": "handle-peg",
+    "transfer_success": "True",
+    "reason": ""
+  },
+  {
+    "file": "results/part_relevance_v2/videos/04_cup_trunk_on_thick_trunk.mp4",
+    "geometry": "hold_trunk_0.070",
+    "subset": "cup-trunk",
+    "transfer_success": "False",
+    "reason": "excessive_penetration"
+  }
+]

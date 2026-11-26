@@ -1,0 +1,210 @@
+{
+ "landscape": [
+  {
+   "case": "translation",
+   "cup_copies": 1,
+   "squared": false,
+   "restricted": false,
+   "argmin_alpha": 0.0,
+   "min_loss": 0.00812856389197605
+  },
+  {
+   "case": "translation",
+   "cup_copies": 1,
+   "squared": false,
+   "restricted": true,
+   "argmin_alpha": 0.0,
+   "min_loss": 0.00812856389197605
+  },
+  {
+   "case": "translation",
+   "cup_copies": 1,
+   "squared": true,
+   "restricted": false,
+   "argmin_alpha": 0.2,
+   "min_loss": 0.00012992915091301527
+  },
+  {
+   "case": "translation",
+   "cup_copies": 1,
+   "squared": true,
+   "restricted": true,
+   "argmin_alpha": 0.2,
+   "min_loss": 0.00012992915091301527
+  },
+  {
+   "case": "translation",
+   "cup_copies": 5,
+   "squared": false,
+   "restricted": false,
+   "argmin_alpha": 1.0,
+   "min_loss": 0.0031579215148424267
+  },
+  {
+   "case": "translation",
+   "cup_copies": 5,
+   "squared": false,
+   "restricted": true,
+   "argmin_alpha": 1.0,
+   "min_loss": 0.0031671578951688417
+  },
+  {
+   "case": "translation",
+   "cup_copies": 5,
+   "squared": true,
+   "restricted": false,
+   "argmin_alpha": 0.9500000000000001,
+   "min_loss": 6.774396744727606e-05
+  },
+  {
+   "case": "translation",
+   "cup_copies": 5,
+   "squared": true,
+   "restricted": true,
+   "argmin_alpha": 0.9500000000000001,
+   "min_loss": 6.781997615640669e-05
+  },
+  {
+   "case": "translation",
+   "cross_part_fraction_at_hp": 0.0
+  },
+  {
+   "case": "rotation",
+   "cup_copies": 1,
+   "squared": false,
+   "restricted": false,
+   "argmin_alpha": 0.0,
+   "min_loss": 0.004962880933727565
+  },
+  {
+   "case": "rotation",
+   "cup_copies": 1,
+   "squared": false,
+   "restricted": true,
+   "argmin_alpha": 0.0,
+   "min_loss": 0.004962880933727565
+  },
+  {
+   "case": "rotation",
+   "cup_copies": 1,
+   "squared": true,
+   "restricted": false,
+   "argmin_alpha": 0.05,
+   "min_loss": 5.8861996761246476e-05
+  },
+  {
+   "case": "rotation",
+   "cup_copies": 1,
+   "squared": true,
+   "restricted": true,
+   "argmin_alpha": 0.05,
+   "min_loss": 5.8861996761246476e-05
+  },
+  {
+   "case": "rotation",
+   "cup_copies": 5,
+   "squared": false,
+   "restricted": false,
+   "argmin_alpha": 1.0,
+   "min_loss": 0.0046222097773907355
+  },
+  {
+   "case": "rotation",
+   "cup_copies": 5,
+   "squared": false,
+   "restricted": true,
+   "argmin_alpha": 1.0,
+   "min_loss": 0.004622209777390735
+  },
+  {
+   "case": "rotation",
+   "cup_copies": 5,
+   "squared": true,
+   "restricted": false,
+   "argmin_alpha": 0.35000000000000003,
+   "min_loss": 8.185528943889507e-05
+  },
+  {
+   "case": "rotation",
+   "cup_copies": 5,
+   "squared": true,
+   "restricted": true,
+   "argmin_alpha": 0.35000000000000003,
+   "min_loss": 8.18552894388951e-05
+  },
+  {
+   "case": "rotation",
+   "cross_part_fraction_at_hp": 0.0
+  },
+  {
+   "case": "both",
+   "cup_copies": 1,
+   "squared": false,
+   "restricted": false,
+   "argmin_alpha": 1.0,
+   "min_loss": 0.011388828898366536
+  },
+  {
+   "case": "both",
+   "cup_copies": 1,
+   "squared": false,
+   "restricted": true,
+   "argmin_alpha": 1.0,
+   "min_loss": 0.011388828898366536
+  },
+  {
+   "case": "both",
+   "cup_copies": 1,
+   "squared": true,
+   "restricted": false,
+   "argmin_alpha": 0.25,
+   "min_loss": 0.000256091138113447
+  },
+  {
+   "case": "both",
+   "cup_copies": 1,
+   "squared": true,
+   "restricted": true,
+   "argmin_alpha": 0.25,
+   "min_loss": 0.00025610862582226533
+  },
+  {
+   "case": "both",
+   "cup_copies": 5,
+   "squared": false,
+   "restricted": false,
+   "argmin_alpha": 1.0,
+   "min_loss": 0.003796276299455512
+  },
+  {
+   "case": "both",
+   "cup_copies": 5,
+   "squared": false,
+   "restricted": true,
+   "argmin_alpha": 1.0,
+   "min_loss": 0.003796276299455512
+  },
+  {
+   "case": "both",
+   "cup_copies": 5,
+   "squared": true,
+   "restricted": false,
+   "argmin_alpha": 0.9500000000000001,
+   "min_loss": 0.00010790610899497225
+  },
+  {
+   "case": "both",
+   "cup_copies": 5,
+   "squared": true,
+   "restricted": true,
+   "argmin_alpha": 0.9500000000000001,
+   "min_loss": 0.00010790610899497225
+  },
+  {
+   "case": "both",
+   "cross_part_fraction_at_hp": 0.0
+  }
+ ],
+ "kabsch_equal_translation_m": 0.03997890988767332,
+ "kabsch_balanced_translation_m": 0.04074765500825047
+}

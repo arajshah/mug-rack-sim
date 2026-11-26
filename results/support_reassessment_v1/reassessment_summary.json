@@ -1,0 +1,293 @@
+{
+ "v2": {
+  "n": 240,
+  "replay_matches_stored": "240/240",
+  "original_hanging": "127/240",
+  "revised_hanging": "124/240",
+  "original_admissible": "121/240",
+  "revised_admissible": "118/240",
+  "changed_hang_to_not": 3,
+  "changed_not_to_hang": 0,
+  "by_group": {
+   "longer_x_peg": {
+    "n": 40,
+    "original_admissible": "26/40",
+    "revised_admissible": "26/40",
+    "original_hanging": "26/40",
+    "revised_hanging": "26/40"
+   },
+   "mug_scale_105": {
+    "n": 40,
+    "original_admissible": "22/40",
+    "revised_admissible": "19/40",
+    "original_hanging": "23/40",
+    "revised_hanging": "20/40"
+   },
+   "nominal": {
+    "n": 40,
+    "original_admissible": "23/40",
+    "revised_admissible": "23/40",
+    "original_hanging": "23/40",
+    "revised_hanging": "23/40"
+   },
+   "raised_x_peg": {
+    "n": 40,
+    "original_admissible": "20/40",
+    "revised_admissible": "20/40",
+    "original_hanging": "23/40",
+    "revised_hanging": "23/40"
+   },
+   "shorter_x_peg": {
+    "n": 40,
+    "original_admissible": "9/40",
+    "revised_admissible": "9/40",
+    "original_hanging": "9/40",
+    "revised_hanging": "9/40"
+   },
+   "thicker_pole": {
+    "n": 40,
+    "original_admissible": "21/40",
+    "revised_admissible": "21/40",
+    "original_hanging": "23/40",
+    "revised_hanging": "23/40"
+   }
+  }
+ },
+ "exp1": {
+  "n": 176,
+  "replay_matches_stored": "176/176",
+  "original_hanging": "145/176",
+  "revised_hanging": "125/176",
+  "original_admissible": "122/176",
+  "revised_admissible": "105/176",
+  "changed_hang_to_not": 23,
+  "changed_not_to_hang": 3,
+  "by_group": {
+   "cup-peg": {
+    "n": 22,
+    "original_admissible": "17/22",
+    "revised_admissible": "15/22",
+    "original_hanging": "17/22",
+    "revised_hanging": "15/22"
+   },
+   "cup-peg+cup-trunk": {
+    "n": 22,
+    "original_admissible": "16/22",
+    "revised_admissible": "13/22",
+    "original_hanging": "19/22",
+    "revised_hanging": "16/22"
+   },
+   "cup-trunk": {
+    "n": 22,
+    "original_admissible": "11/22",
+    "revised_admissible": "10/22",
+    "original_hanging": "18/22",
+    "revised_hanging": "16/22"
+   },
+   "handle-peg": {
+    "n": 22,
+    "original_admissible": "17/22",
+    "revised_admissible": "15/22",
+    "original_hanging": "17/22",
+    "revised_hanging": "15/22"
+   },
+   "handle-peg+cup-peg": {
+    "n": 22,
+    "original_admissible": "17/22",
+    "revised_admissible": "15/22",
+    "original_hanging": "17/22",
+    "revised_hanging": "15/22"
+   },
+   "handle-peg+cup-peg+cup-trunk": {
+    "n": 22,
+    "original_admissible": "17/22",
+    "revised_admissible": "14/22",
+    "original_hanging": "19/22",
+    "revised_hanging": "16/22"
+   },
+   "handle-peg+cup-trunk": {
+    "n": 22,
+    "original_admissible": "15/22",
+    "revised_admissible": "12/22",
+    "original_hanging": "19/22",
+    "revised_hanging": "16/22"
+   },
+   "no_adaptation": {
+    "n": 22,
+    "original_admissible": "12/22",
+    "revised_admissible": "11/22",
+    "original_hanging": "19/22",
+    "revised_hanging": "16/22"
+   }
+  }
+ },
+ "exp2": {
+  "n": 224,
+  "replay_matches_stored": "224/224",
+  "original_hanging": "173/224",
+  "revised_hanging": "159/224",
+  "original_admissible": "151/224",
+  "revised_admissible": "140/224",
+  "changed_hang_to_not": 16,
+  "changed_not_to_hang": 2,
+  "by_group": {
+   "cup-peg": {
+    "n": 28,
+    "original_admissible": "20/28",
+    "revised_admissible": "18/28",
+    "original_hanging": "20/28",
+    "revised_hanging": "18/28"
+   },
+   "cup-peg+cup-trunk": {
+    "n": 28,
+    "original_admissible": "19/28",
+    "revised_admissible": "17/28",
+    "original_hanging": "23/28",
+    "revised_hanging": "21/28"
+   },
+   "cup-trunk": {
+    "n": 28,
+    "original_admissible": "15/28",
+    "revised_admissible": "15/28",
+    "original_hanging": "22/28",
+    "revised_hanging": "20/28"
+   },
+   "handle-peg": {
+    "n": 28,
+    "original_admissible": "20/28",
+    "revised_admissible": "18/28",
+    "original_hanging": "20/28",
+    "revised_hanging": "18/28"
+   },
+   "handle-peg+cup-peg": {
+    "n": 28,
+    "original_admissible": "20/28",
+    "revised_admissible": "18/28",
+    "original_hanging": "20/28",
+    "revised_hanging": "18/28"
+   },
+   "handle-peg+cup-peg+cup-trunk": {
+    "n": 28,
+    "original_admissible": "20/28",
+    "revised_admissible": "19/28",
+    "original_hanging": "23/28",
+    "revised_hanging": "22/28"
+   },
+   "handle-peg+cup-trunk": {
+    "n": 28,
+    "original_admissible": "19/28",
+    "revised_admissible": "17/28",
+    "original_hanging": "23/28",
+    "revised_hanging": "22/28"
+   },
+   "no_adaptation": {
+    "n": 28,
+    "original_admissible": "18/28",
+    "revised_admissible": "18/28",
+    "original_hanging": "22/28",
+    "revised_hanging": "20/28"
+   }
+  }
+ },
+ "exp3": {
+  "n": 256,
+  "replay_matches_stored": "256/256",
+  "original_hanging": "252/256",
+  "revised_hanging": "223/256",
+  "original_admissible": "227/256",
+  "revised_admissible": "202/256",
+  "changed_hang_to_not": 29,
+  "changed_not_to_hang": 0,
+  "by_group": {
+   "cup-peg": {
+    "n": 32,
+    "original_admissible": "25/32",
+    "revised_admissible": "23/32",
+    "original_hanging": "32/32",
+    "revised_hanging": "29/32"
+   },
+   "cup-peg+cup-trunk": {
+    "n": 32,
+    "original_admissible": "25/32",
+    "revised_admissible": "23/32",
+    "original_hanging": "32/32",
+    "revised_hanging": "29/32"
+   },
+   "cup-trunk": {
+    "n": 32,
+    "original_admissible": "27/32",
+    "revised_admissible": "25/32",
+    "original_hanging": "32/32",
+    "revised_hanging": "29/32"
+   },
+   "handle-peg": {
+    "n": 32,
+    "original_admissible": "31/32",
+    "revised_admissible": "26/32",
+    "original_hanging": "31/32",
+    "revised_hanging": "26/32"
+   },
+   "handle-peg+cup-peg": {
+    "n": 32,
+    "original_admissible": "31/32",
+    "revised_admissible": "27/32",
+    "original_hanging": "31/32",
+    "revised_hanging": "27/32"
+   },
+   "handle-peg+cup-peg+cup-trunk": {
+    "n": 32,
+    "original_admissible": "30/32",
+    "revised_admissible": "26/32",
+    "original_hanging": "31/32",
+    "revised_hanging": "27/32"
+   },
+   "handle-peg+cup-trunk": {
+    "n": 32,
+    "original_admissible": "31/32",
+    "revised_admissible": "27/32",
+    "original_hanging": "31/32",
+    "revised_hanging": "27/32"
+   },
+   "no_adaptation": {
+    "n": 32,
+    "original_admissible": "27/32",
+    "revised_admissible": "25/32",
+    "original_hanging": "32/32",
+    "revised_hanging": "29/32"
+   }
+  }
+ },
+ "density": {
+  "n": 1107,
+  "replay_matches_stored": "1107/1107",
+  "original_hanging": "1107/1107",
+  "revised_hanging": "951/1107",
+  "original_admissible": "947/1107",
+  "revised_admissible": "792/1107",
+  "changed_hang_to_not": 156,
+  "changed_not_to_hang": 0,
+  "by_group": {
+   "kabsch_local": {
+    "n": 675,
+    "original_admissible": "602/675",
+    "revised_admissible": "498/675",
+    "original_hanging": "675/675",
+    "revised_hanging": "571/675"
+   },
+   "psw_chamfer": {
+    "n": 405,
+    "original_admissible": "329/405",
+    "revised_admissible": "283/405",
+    "original_hanging": "405/405",
+    "revised_hanging": "358/405"
+   },
+   "psw_chamfer_fixed_scale": {
+    "n": 27,
+    "original_admissible": "16/27",
+    "revised_admissible": "11/27",
+    "original_hanging": "27/27",
+    "revised_hanging": "22/27"
+   }
+  }
+ }
+}

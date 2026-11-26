@@ -1,0 +1,14 @@
+{
+  "reconstruction_selected": "cup-peg",
+  "handle_peg": "handle-peg",
+  "all_available": "handle-peg+cup-peg+cup-trunk",
+  "tie_set": [
+    "cup-peg",
+    "cup-peg+cup-trunk",
+    "cup-trunk",
+    "handle-peg",
+    "handle-peg+cup-peg",
+    "handle-peg+cup-peg+cup-trunk",
+    "handle-peg+cup-trunk"
+  ]
+}

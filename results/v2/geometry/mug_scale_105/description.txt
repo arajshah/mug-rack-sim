@@ -1,0 +1,1 @@
+Uniform mug scale 1.05 on the visual mesh, collision primitives, and inertia (mass scales with volume, inertia with length^5). Rack geometry unchanged.

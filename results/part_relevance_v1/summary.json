@@ -1,0 +1,265 @@
+{
+  "n_transfer_rows": 352,
+  "n_feasible_geometries": 21,
+  "infeasible_geometries": [
+    "peg_angle_+15"
+  ],
+  "subset_success_counts": [
+    {
+      "subset": "cup-peg",
+      "successes": 17,
+      "n": 21,
+      "rate": 0.8095238095238095
+    },
+    {
+      "subset": "cup-peg+cup-trunk",
+      "successes": 16,
+      "n": 21,
+      "rate": 0.7619047619047619
+    },
+    {
+      "subset": "cup-trunk",
+      "successes": 11,
+      "n": 21,
+      "rate": 0.5238095238095238
+    },
+    {
+      "subset": "handle-peg",
+      "successes": 17,
+      "n": 21,
+      "rate": 0.8095238095238095
+    },
+    {
+      "subset": "handle-peg+cup-peg",
+      "successes": 17,
+      "n": 21,
+      "rate": 0.8095238095238095
+    },
+    {
+      "subset": "handle-peg+cup-peg+cup-trunk",
+      "successes": 17,
+      "n": 21,
+      "rate": 0.8095238095238095
+    },
+    {
+      "subset": "handle-peg+cup-trunk",
+      "successes": 15,
+      "n": 21,
+      "rate": 0.7142857142857143
+    },
+    {
+      "subset": "handle-peg+handle-trunk",
+      "successes": 0,
+      "n": 21,
+      "rate": 0.0
+    },
+    {
+      "subset": "handle-peg+handle-trunk+cup-peg",
+      "successes": 0,
+      "n": 21,
+      "rate": 0.0
+    },
+    {
+      "subset": "handle-peg+handle-trunk+cup-peg+cup-trunk",
+      "successes": 0,
+      "n": 21,
+      "rate": 0.0
+    },
+    {
+      "subset": "handle-peg+handle-trunk+cup-trunk",
+      "successes": 0,
+      "n": 21,
+      "rate": 0.0
+    },
+    {
+      "subset": "handle-trunk",
+      "successes": 0,
+      "n": 21,
+      "rate": 0.0
+    },
+    {
+      "subset": "handle-trunk+cup-peg",
+      "successes": 0,
+      "n": 21,
+      "rate": 0.0
+    },
+    {
+      "subset": "handle-trunk+cup-peg+cup-trunk",
+      "successes": 0,
+      "n": 21,
+      "rate": 0.0
+    },
+    {
+      "subset": "handle-trunk+cup-trunk",
+      "successes": 0,
+      "n": 21,
+      "rate": 0.0
+    },
+    {
+      "subset": "no_adaptation",
+      "successes": 12,
+      "n": 21,
+      "rate": 0.5714285714285714
+    }
+  ],
+  "oracle_upper_bound_subset": "handle-peg+cup-peg+cup-trunk",
+  "reconstructions": [
+    {
+      "subset": "cup-peg",
+      "status": "ok",
+      "translation_m": 1.8670653977139892e-16,
+      "rotation_deg": 0.0,
+      "official_pose_distance": 1.8670653977139892e-16,
+      "selected": true,
+      "tied_with_best": true,
+      "icp_spread": 3.187501744498884
+    },
+    {
+      "subset": "cup-peg+cup-trunk",
+      "status": "ok",
+      "translation_m": 8.840488512703019e-16,
+      "rotation_deg": 0.0,
+      "official_pose_distance": 8.840488512703019e-16,
+      "selected": false,
+      "tied_with_best": true,
+      "icp_spread": 3.173729017226157
+    },
+    {
+      "subset": "cup-trunk",
+      "status": "ok",
+      "translation_m": 1.2103149654949043e-15,
+      "rotation_deg": 1.7075472925031877e-06,
+      "official_pose_distance": 2.9802323598010275e-08,
+      "selected": false,
+      "tied_with_best": true,
+      "icp_spread": 3.187501729597723
+    },
+    {
+      "subset": "handle-peg",
+      "status": "ok",
+      "translation_m": 4.0269504754516817e-16,
+      "rotation_deg": 0.0,
+      "official_pose_distance": 4.0269504754516817e-16,
+      "selected": false,
+      "tied_with_best": true,
+      "icp_spread": 3.3764741755498604
+    },
+    {
+      "subset": "handle-peg+cup-peg",
+      "status": "ok",
+      "translation_m": 5.405215745588179e-16,
+      "rotation_deg": 0.0,
+      "official_pose_distance": 5.405215745588179e-16,
+      "selected": false,
+      "tied_with_best": true,
+      "icp_spread": 2.5858169947817626
+    },
+    {
+      "subset": "handle-peg+cup-peg+cup-trunk",
+      "status": "ok",
+      "translation_m": 1.1350130130534285e-15,
+      "rotation_deg": 0.0,
+      "official_pose_distance": 1.1350130130534285e-15,
+      "selected": false,
+      "tied_with_best": true,
+      "icp_spread": 2.781317206238468
+    },
+    {
+      "subset": "handle-peg+cup-trunk",
+      "status": "ok",
+      "translation_m": 1.1141193154943385e-15,
+      "rotation_deg": 0.0,
+      "official_pose_distance": 1.1141193154943385e-15,
+      "selected": false,
+      "tied_with_best": true,
+      "icp_spread": 2.5858169947817613
+    },
+    {
+      "subset": "handle-peg+handle-trunk",
+      "status": "no_interaction_points",
+      "translation_m": null,
+      "rotation_deg": null,
+      "official_pose_distance": null,
+      "selected": false,
+      "tied_with_best": false,
+      "icp_spread": null
+    },
+    {
+      "subset": "handle-peg+handle-trunk+cup-peg",
+      "status": "no_interaction_points",
+      "translation_m": null,
+      "rotation_deg": null,
+      "official_pose_distance": null,
+      "selected": false,
+      "tied_with_best": false,
+      "icp_spread": null
+    },
+    {
+      "subset": "handle-peg+handle-trunk+cup-peg+cup-trunk",
+      "status": "no_interaction_points",
+      "translation_m": null,
+      "rotation_deg": null,
+      "official_pose_distance": null,
+      "selected": false,
+      "tied_with_best": false,
+      "icp_spread": null
+    },
+    {
+      "subset": "handle-peg+handle-trunk+cup-trunk",
+      "status": "no_interaction_points",
+      "translation_m": null,
+      "rotation_deg": null,
+      "official_pose_distance": null,
+      "selected": false,
+      "tied_with_best": false,
+      "icp_spread": null
+    },
+    {
+      "subset": "handle-trunk",
+      "status": "no_interaction_points",
+      "translation_m": null,
+      "rotation_deg": null,
+      "official_pose_distance": null,
+      "selected": false,
+      "tied_with_best": false,
+      "icp_spread": null
+    },
+    {
+      "subset": "handle-trunk+cup-peg",
+      "status": "no_interaction_points",
+      "translation_m": null,
+      "rotation_deg": null,
+      "official_pose_distance": null,
+      "selected": false,
+      "tied_with_best": false,
+      "icp_spread": null
+    },
+    {
+      "subset": "handle-trunk+cup-peg+cup-trunk",
+      "status": "no_interaction_points",
+      "translation_m": null,
+      "rotation_deg": null,
+      "official_pose_distance": null,
+      "selected": false,
+      "tied_with_best": false,
+      "icp_spread": null
+    },
+    {
+      "subset": "handle-trunk+cup-trunk",
+      "status": "no_interaction_points",
+      "translation_m": null,
+      "rotation_deg": null,
+      "official_pose_distance": null,
+      "selected": false,
+      "tied_with_best": false,
+      "icp_spread": null
+    }
+  ],
+  "oracle_upper_bound_subsets": [
+    "cup-peg",
+    "handle-peg",
+    "handle-peg+cup-peg",
+    "handle-peg+cup-peg+cup-trunk"
+  ],
+  "oracle_note": "Several subsets share the maximum hanging count. Naming one of them is not a unique oracle."
+}

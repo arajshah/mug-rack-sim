@@ -1,0 +1,42 @@
+{
+ "v2": {
+  "n": 240,
+  "missing": 0,
+  "original": "127/240",
+  "load_based": "124/240",
+  "capability": "118/240",
+  "admissible_capability": "112/240"
+ },
+ "exp1": {
+  "n": 176,
+  "missing": 0,
+  "original": "145/176",
+  "load_based": "125/176",
+  "capability": "133/176",
+  "admissible_capability": "111/176"
+ },
+ "exp2": {
+  "n": 224,
+  "missing": 0,
+  "original": "173/224",
+  "load_based": "159/224",
+  "capability": "157/224",
+  "admissible_capability": "139/224"
+ },
+ "exp3": {
+  "n": 256,
+  "missing": 0,
+  "original": "252/256",
+  "load_based": "223/256",
+  "capability": "240/256",
+  "admissible_capability": "219/256"
+ },
+ "density": {
+  "n": 1107,
+  "missing": 0,
+  "original": "1107/1107",
+  "load_based": "951/1107",
+  "capability": "1107/1107",
+  "admissible_capability": "947/1107"
+ }
+}

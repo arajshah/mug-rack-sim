@@ -1,0 +1,12 @@
+{
+ "kabsch_duplicate_std": 0.26225697863940417,
+ "screen_rule": "mean std of toward_cp across ratios, duplicate conflicts; pass if < half of kabsch",
+ "part_normalized": {
+  "std": 0.005808794789277973,
+  "passes_screen": true
+ },
+ "unique_points": {
+  "std": 0.005808794789277957,
+  "passes_screen": true
+ }
+}

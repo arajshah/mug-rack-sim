@@ -1,0 +1,20 @@
+{
+ "sample_id": "combined_cup_dy_-0.006_peg_dz_-0.015__resample__c5h1__s2",
+ "geometry": "combined_cup_dy_-0.006_peg_dz_-0.015",
+ "kind": "combined",
+ "mug": "cup_dy_-0.006",
+ "rack": {
+  "name": "peg_dz_-0.015",
+  "family": "peg_height",
+  "peg_length_scale": 1.0,
+  "peg_angle_deg": 0.0,
+  "peg_dz": -0.015,
+  "pole_radius": 0.0375,
+  "bulge_radius": null
+ },
+ "ratio": "5:1",
+ "n_cup": 240,
+ "n_handle": 48,
+ "unique_cup": 240,
+ "unique_handle": 48
+}

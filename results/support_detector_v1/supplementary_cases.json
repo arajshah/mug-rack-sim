@@ -1,0 +1,116 @@
+[
+ {
+  "case_id": "supp_low_00",
+  "intent": "low_height_supplement",
+  "mug": "nominal",
+  "rack": "peg_long15_dn50",
+  "position": [
+   0.18,
+   -0.099,
+   0.10920000000000007
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "note": "added after freeze",
+  "split": "heldout_supplement"
+ },
+ {
+  "case_id": "supp_low_01",
+  "intent": "low_height_supplement",
+  "mug": "nominal",
+  "rack": "peg_long15_dn50",
+  "position": [
+   0.21374999999999997,
+   -0.099,
+   0.12517500000000004
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "note": "added after freeze",
+  "split": "heldout_supplement"
+ },
+ {
+  "case_id": "supp_low_02",
+  "intent": "low_height_supplement",
+  "mug": "nominal",
+  "rack": "peg_long15_dn70",
+  "position": [
+   0.18,
+   -0.099,
+   0.0892
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "note": "added after freeze",
+  "split": "heldout_supplement"
+ },
+ {
+  "case_id": "supp_low_03",
+  "intent": "low_height_supplement",
+  "mug": "nominal",
+  "rack": "peg_long15_dn70",
+  "position": [
+   0.21374999999999997,
+   -0.099,
+   0.10517500000000002
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "note": "added after freeze",
+  "split": "heldout_supplement"
+ },
+ {
+  "case_id": "supp_low_04",
+  "intent": "low_height_supplement",
+  "mug": "nominal",
+  "rack": "peg_long15_dn90",
+  "position": [
+   0.18,
+   -0.099,
+   0.06920000000000004
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "note": "added after freeze",
+  "split": "heldout_supplement"
+ },
+ {
+  "case_id": "supp_low_05",
+  "intent": "low_height_supplement",
+  "mug": "nominal",
+  "rack": "peg_long15_dn90",
+  "position": [
+   0.21374999999999997,
+   -0.099,
+   0.085175
+  ],
+  "quat": [
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "note": "added after freeze",
+  "split": "heldout_supplement"
+ }
+]

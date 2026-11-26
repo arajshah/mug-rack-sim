@@ -1,0 +1,10 @@
+[
+  {
+    "name": "concave_obj_collision",
+    "reason": "MuJoCo collides a mesh geom as its convex hull. Using mug_upright.obj or rack_meters.obj as collision geometry would close the handle opening and merge separate pegs into one hull, so the hanging task would no longer be the one the capsule model tests."
+  },
+  {
+    "name": "handle_only_scale",
+    "reason": "Scaling the handle capsules without the visual mesh would make a rendered label refer to different geometry than the contact model. That comparison was not run."
+  }
+]

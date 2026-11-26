@@ -1,0 +1,34 @@
+<mujoco model="mug-and-rack">
+  <compiler angle="radian" meshdir="/cs/local/nbu/people/ashah264/mug-rack-sim/assets"/>
+  <option timestep="0.002" gravity="0 0 -9.81" integrator="implicitfast"/>
+  <visual>
+    <global offwidth="640" offheight="480"/>
+  </visual>
+  <asset>
+    <mesh name="rack_visual" file="rack_meters.obj"/>
+    <mesh name="mug_visual" file="mug_upright.obj"/>
+  </asset>
+  <worldbody>
+    <light pos="0 -1 1.6" dir="0 0 -1" directional="true"/>
+    <geom name="floor" type="plane" size="1.2 1.2 0.01" rgba="0.8 0.82 0.84 1" friction="1.2 0.005 0.0001"/>
+    <body name="rack" pos="0 0 0">
+      <geom name="rack_visual" type="mesh" mesh="rack_visual" contype="0" conaffinity="0" density="0" rgba="0.66 0.46 0.22 0.25"/>
+      <geom name="rack_base" type="cylinder" pos="0 0 0.00625" size="0.15 0.00625" rgba="0.45 0.45 0.45 0.45" friction="1.5 0.005 0.0001"/>
+      <geom name="rack_pole" type="cylinder" pos="0 0 0.275" size="0.0375 0.275" rgba="0.45 0.45 0.45 0.45" friction="1.5 0.005 0.0001"/>
+      <geom name="rack_peg_x_pos" type="capsule" fromto="0 0 0.194 0.15 0 0.265" size="0.0125" rgba="0.62 0.42 0.18 1" friction="1.5 0.005 0.0001"/>
+      <geom name="rack_peg_x_neg" type="capsule" fromto="0 0 0.194 -0.15 0 0.265" size="0.0125" rgba="0.62 0.42 0.18 1" friction="1.5 0.005 0.0001"/>
+      <geom name="rack_peg_y_pos" type="capsule" fromto="0 0 0.394 0 0.14 0.466" size="0.0125" rgba="0.62 0.42 0.18 1" friction="1.5 0.005 0.0001"/>
+      <geom name="rack_peg_y_neg" type="capsule" fromto="0 0 0.394 0 -0.14 0.466" size="0.0125" rgba="0.62 0.42 0.18 1" friction="1.5 0.005 0.0001"/>
+    </body>
+    <body name="mug" pos="0.115425 -0.087097 0.12692" quat="0.99796 0.0638174 -0.00195252 -0.000390408">
+      <freejoint name="mug_free"/>
+      <inertial pos="0 0.00203393 0.118619" mass="0.35" diaginertia="0.00184615 0.0017697 0.00106825"/>
+      <geom name="mug_visual" type="mesh" mesh="mug_visual" contype="0" conaffinity="0" density="0" rgba="0.20 0.56 0.81 0"/>
+      <geom name="mug_cup" type="cylinder" pos="0 0 0.119" size="0.076 0.105" density="0" rgba="0.20 0.56 0.81 0.28" friction="1.3 0.005 0.0001"/>
+      <geom name="mug_handle_lower" type="capsule" fromto="0 0.069 0.043 0 0.114 0.058" size="0.01" density="0" rgba="0.12 0.32 0.58 0.95" friction="1.5 0.005 0.0001"/>
+      <geom name="mug_handle_outer_lower" type="capsule" fromto="0 0.114 0.058 0 0.132 0.113" size="0.01" density="0" rgba="0.12 0.32 0.58 0.95" friction="1.5 0.005 0.0001"/>
+      <geom name="mug_handle_outer_upper" type="capsule" fromto="0 0.132 0.113 0 0.105 0.145" size="0.01" density="0" rgba="0.12 0.32 0.58 0.95" friction="1.5 0.005 0.0001"/>
+      <geom name="mug_handle_upper" type="capsule" fromto="0 0.105 0.145 0 0.069 0.145" size="0.01" density="0" rgba="0.12 0.32 0.58 0.95" friction="1.5 0.005 0.0001"/>
+    </body>
+  </worldbody>
+</mujoco>

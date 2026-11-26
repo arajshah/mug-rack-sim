@@ -1,0 +1,38 @@
+dev: 47 pending
+Process Process-2:
+Process Process-3:
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/cs/local/nbu/people/ashah264/mug-rack-sim/run_density_v3_gpu.py", line 45, in worker
+    os.environ['CUDA_VISIBLE_DEVICES'] = physical_ids[gpu_index]
+                                         ~~~~~~~~~~~~^^^^^^^^^^^
+IndexError: list index out of range
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/cs/local/nbu/people/ashah264/mug-rack-sim/run_density_v3_gpu.py", line 45, in worker
+    os.environ['CUDA_VISIBLE_DEVICES'] = physical_ids[gpu_index]
+                                         ~~~~~~~~~~~~^^^^^^^^^^^
+IndexError: list index out of range
+gpu 0 original conflict_low_handle_high_cup__resample__c20h1__s0 44.3s
+gpu 0 combined conflict_low_handle_high_cup__resample__c20h1__s1 22.2s
+gpu 0 original conflict_low_handle_high_cup__resample__c2h1__s1 19.8s
+gpu 0 combined conflict_low_handle_high_cup__skew__c1h1__s0 21.6s
+gpu 0 combined conflict_low_handle_high_cup__skew__c1h1__s1 21.6s
+gpu 0 density conflict_low_handle_high_cup__skew__c1h20__s0 21.6s
+gpu 0 original conflict_low_handle_high_cup__skew__c1h20__s1 23.0s
+gpu 0 squared_part conflict_low_handle_high_cup__skew__c1h20__s1 19.4s
+gpu 0 combined conflict_low_handle_high_cup__skew__c1h2__s0 21.5s
+gpu 0 density conflict_low_handle_high_cup__skew__c1h2__s1 21.6s
+gpu 0 original conflict_low_handle_high_cup__skew__c20h1__s0 23.2s
+gpu 0 squared_part conflict_low_handle_high_cup__skew__c20h1__s0 19.4s
+gpu 0 combined conflict_low_handle_high_cup__skew__c20h1__s1 21.3s
+gpu 0 density conflict_low_handle_high_cup__skew__c2h1__s0 21.7s
+gpu 0 original conflict_low_handle_high_cup__skew__c2h1__s1 23.2s
+gpu 0 squared conflict_low_handle_high_cup__skew__c2h1__s1 15.2s
+workers failed: [1, 1]

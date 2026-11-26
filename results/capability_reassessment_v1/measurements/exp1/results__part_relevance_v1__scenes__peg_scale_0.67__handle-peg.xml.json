@@ -1,0 +1,1 @@
+{"intended_peg": null, "original_hanging": false, "original_settled": true, "original_peg_frac": 0.0, "original_floor_frac": 1.0, "original_mean_height": 0.07562250483959183, "initial_min_dist_m": null, "engaged": false, "capability": false, "flag": "no_intended_peg", "load_based": false, "scene": "results/part_relevance_v1/scenes/peg_scale_0.67__handle-peg.xml"}

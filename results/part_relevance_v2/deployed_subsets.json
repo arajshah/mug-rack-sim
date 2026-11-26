@@ -1,0 +1,11 @@
+{
+  "single_D0": "cup-peg",
+  "two_identical": "handle-peg+cup-peg+cup-trunk",
+  "two_peg": "cup-peg+cup-trunk",
+  "three_diverse": "handle-peg+cup-peg",
+  "four_diverse": "handle-peg+cup-peg",
+  "two_peg_D0_D2": "handle-peg+cup-peg",
+  "two_peg_D1_D2": "handle-peg",
+  "two_trunk_D0_D3": "cup-peg",
+  "three_without_D0": "cup-peg+cup-trunk"
+}

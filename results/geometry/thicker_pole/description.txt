@@ -1,0 +1,1 @@
+Increase the rack pole radius from 3.75 cm to 5.0 cm. Pegs and the mug are unchanged.

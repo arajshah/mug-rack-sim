@@ -1,0 +1,1 @@
+Translate the +X peg up by 1.5 cm. Length, slope, and radius unchanged. The root stays inside the pole.

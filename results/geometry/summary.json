@@ -1,0 +1,98 @@
+[
+  {
+    "name": "longer_x_peg",
+    "description": "Extend the +X peg tip from x=0.15 m to x=0.19 m along the same slope. Radius unchanged.",
+    "render_model": "results/geometry/longer_x_peg/scenes/t000.xml",
+    "n_trials": 40,
+    "n_reliable": 40,
+    "n_unreliable_initial_condition": 0,
+    "n_prediction_pass": 26,
+    "n_nominal_pass_on_same_trials": 23,
+    "n_prediction_flips": 3,
+    "flip_trial_ids": [
+      "t029",
+      "t030",
+      "t031"
+    ],
+    "unreliable_trial_ids": []
+  },
+  {
+    "name": "shorter_x_peg",
+    "description": "Shorten the +X peg tip from x=0.15 m to x=0.10 m along the same slope. Radius unchanged.",
+    "render_model": "results/geometry/shorter_x_peg/scenes/t000.xml",
+    "n_trials": 40,
+    "n_reliable": 40,
+    "n_unreliable_initial_condition": 0,
+    "n_prediction_pass": 9,
+    "n_nominal_pass_on_same_trials": 23,
+    "n_prediction_flips": 14,
+    "flip_trial_ids": [
+      "t000",
+      "t004",
+      "t005",
+      "t008",
+      "t010",
+      "t026",
+      "t027",
+      "t028",
+      "t032",
+      "t034",
+      "t035",
+      "t036",
+      "t038",
+      "t039"
+    ],
+    "unreliable_trial_ids": []
+  },
+  {
+    "name": "raised_x_peg",
+    "description": "Translate the +X peg up by 1.5 cm. Length, slope, and radius unchanged. The root stays inside the pole.",
+    "render_model": "results/geometry/raised_x_peg/scenes/t000.xml",
+    "n_trials": 40,
+    "n_reliable": 37,
+    "n_unreliable_initial_condition": 3,
+    "n_prediction_pass": 20,
+    "n_nominal_pass_on_same_trials": 20,
+    "n_prediction_flips": 0,
+    "flip_trial_ids": [],
+    "unreliable_trial_ids": [
+      "t034",
+      "t035",
+      "t036"
+    ]
+  },
+  {
+    "name": "mug_scale_105",
+    "description": "Uniform mug scale 1.05 on the visual mesh, collision primitives, and inertia (mass scales with volume, inertia with length^5). Rack geometry unchanged.",
+    "render_model": "results/geometry/mug_scale_105/scenes/t000.xml",
+    "n_trials": 40,
+    "n_reliable": 39,
+    "n_unreliable_initial_condition": 1,
+    "n_prediction_pass": 20,
+    "n_nominal_pass_on_same_trials": 22,
+    "n_prediction_flips": 2,
+    "flip_trial_ids": [
+      "t008",
+      "t033"
+    ],
+    "unreliable_trial_ids": [
+      "t037"
+    ]
+  },
+  {
+    "name": "thicker_pole",
+    "description": "Increase the rack pole radius from 3.75 cm to 5.0 cm. Pegs and the mug are unchanged.",
+    "render_model": "results/geometry/thicker_pole/scenes/t000.xml",
+    "n_trials": 40,
+    "n_reliable": 38,
+    "n_unreliable_initial_condition": 2,
+    "n_prediction_pass": 21,
+    "n_nominal_pass_on_same_trials": 21,
+    "n_prediction_flips": 0,
+    "flip_trial_ids": [],
+    "unreliable_trial_ids": [
+      "t003",
+      "t006"
+    ]
+  }
+]

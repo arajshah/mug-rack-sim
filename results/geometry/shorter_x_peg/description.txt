@@ -1,0 +1,1 @@
+Shorten the +X peg tip from x=0.15 m to x=0.10 m along the same slope. Radius unchanged.

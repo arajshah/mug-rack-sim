@@ -1,0 +1,254 @@
+[
+  {
+    "name": "hold_dz_-0.030",
+    "family": "peg_height",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 0.0,
+    "peg_dz": -0.03,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "hold_dz_-0.012",
+    "family": "peg_height",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 0.0,
+    "peg_dz": -0.012,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "hold_dz_+0.012",
+    "family": "peg_height",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.012,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "hold_dz_+0.018",
+    "family": "peg_height",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.018,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "hold_dz_+0.035",
+    "family": "peg_height",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.035,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "hold_scale_0.60",
+    "family": "peg_length",
+    "peg_length_scale": 0.6,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "hold_scale_0.75",
+    "family": "peg_length",
+    "peg_length_scale": 0.75,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "hold_scale_0.90",
+    "family": "peg_length",
+    "peg_length_scale": 0.9,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "hold_scale_1.10",
+    "family": "peg_length",
+    "peg_length_scale": 1.1,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "hold_scale_1.25",
+    "family": "peg_length",
+    "peg_length_scale": 1.25,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "hold_scale_1.45",
+    "family": "peg_length",
+    "peg_length_scale": 1.45,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "hold_angle_-18",
+    "family": "peg_angle",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": -18.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "hold_angle_-12",
+    "family": "peg_angle",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": -12.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "hold_angle_-5",
+    "family": "peg_angle",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": -5.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "hold_angle_+5",
+    "family": "peg_angle",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 5.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "hold_angle_+10",
+    "family": "peg_angle",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 10.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "hold_angle_+18",
+    "family": "peg_angle",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 18.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "hold_trunk_0.022",
+    "family": "trunk_radius",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.022,
+    "bulge_radius": null
+  },
+  {
+    "name": "hold_trunk_0.032",
+    "family": "trunk_radius",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.032,
+    "bulge_radius": null
+  },
+  {
+    "name": "hold_trunk_0.042",
+    "family": "trunk_radius",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.042,
+    "bulge_radius": null
+  },
+  {
+    "name": "hold_trunk_0.058",
+    "family": "trunk_radius",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.058,
+    "bulge_radius": null
+  },
+  {
+    "name": "hold_trunk_0.070",
+    "family": "trunk_radius",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.07,
+    "bulge_radius": null
+  },
+  {
+    "name": "hold_bulge_0.055",
+    "family": "trunk_bulge",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.0375,
+    "bulge_radius": 0.055
+  },
+  {
+    "name": "hold_short_thick",
+    "family": "combined",
+    "peg_length_scale": 0.75,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.05,
+    "bulge_radius": null
+  },
+  {
+    "name": "hold_raised_tilt",
+    "family": "combined",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 6.0,
+    "peg_dz": 0.015,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  },
+  {
+    "name": "hold_long_thin",
+    "family": "combined",
+    "peg_length_scale": 1.3,
+    "peg_angle_deg": 0.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.03,
+    "bulge_radius": null
+  },
+  {
+    "name": "hold_low_midtrunk",
+    "family": "combined",
+    "peg_length_scale": 1.0,
+    "peg_angle_deg": 0.0,
+    "peg_dz": -0.015,
+    "pole_radius": 0.045,
+    "bulge_radius": null
+  },
+  {
+    "name": "hold_tilt_long",
+    "family": "combined",
+    "peg_length_scale": 1.15,
+    "peg_angle_deg": 10.0,
+    "peg_dz": 0.0,
+    "pole_radius": 0.0375,
+    "bulge_radius": null
+  }
+]

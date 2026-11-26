@@ -1,0 +1,6 @@
+{
+  "single_nominal": "cup-peg",
+  "rack_only": "handle-peg+cup-peg",
+  "mug_only": "handle-peg",
+  "mug_and_rack": "handle-peg"
+}

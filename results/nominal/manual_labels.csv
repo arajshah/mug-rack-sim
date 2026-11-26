@@ -1,0 +1,41 @@
+trial_id,label,reviewer,notes,evidence
+t000,SUCCESS,offscreen-render review,Final frame is tilted off the floor with the handle on a lower peg and the body against the pole.,results/nominal/review/t000.png
+t001,FAILURE,offscreen-render review,Mug drops and stands on the floor beside the rack.,results/nominal/review/t001.png
+t002,SUCCESS,offscreen-render review,"Final frame is a tilted hang on a peg, off the floor, stable from 8 s to 15 s.",results/nominal/review/t002.png
+t003,SUCCESS,offscreen-render review,"Final frame is a tilted hang on a peg, off the floor, stable from 8 s to 15 s.",results/nominal/review/t003.png
+t004,SUCCESS,offscreen-render review,"Final frame is a tilted hang on a peg, off the floor, stable from 8 s to 15 s.",results/nominal/review/t004.png
+t005,SUCCESS,offscreen-render review,"Final frame is a tilted hang on a peg, off the floor, stable from 8 s to 15 s.",results/nominal/review/t005.png
+t006,SUCCESS,offscreen-render review,"Final frame is a tilted hang on a peg, off the floor, stable from 8 s to 15 s.",results/nominal/review/t006.png
+t007,SUCCESS,offscreen-render review,"Final frame is a tilted hang on a peg, off the floor, stable from 8 s to 15 s.",results/nominal/review/t007.png
+t008,SUCCESS,offscreen-render review,"Final frame is a tilted hang on a peg, off the floor, stable from 8 s to 15 s.",results/nominal/review/t008.png
+t009,SUCCESS,offscreen-render review,"Final frame is a tilted hang on a peg, off the floor, stable from 8 s to 15 s.",results/nominal/review/t009.png
+t010,SUCCESS,offscreen-render review,"Final frame is a tilted hang on a peg, off the floor, stable from 8 s to 15 s.",results/nominal/review/t010.png
+t011,SUCCESS,offscreen-render review,"Mug hangs from an upper peg, off the floor, and is still there at 15 s.",results/nominal/review/t011.png
+t012,SUCCESS,offscreen-render review,"Mug hangs from an upper peg, off the floor, and is still there at 15 s.",results/nominal/review/t012.png
+t013,FAILURE,offscreen-render review,Mug is on the floor and not supported by a peg.,results/nominal/review/t013.png
+t014,FAILURE,offscreen-render review,Mug is on the floor and not supported by a peg.,results/nominal/review/t014.png
+t015,FAILURE,offscreen-render review,Mug is on the floor and not supported by a peg.,results/nominal/review/t015.png
+t016,FAILURE,offscreen-render review,Mug is on the floor and not supported by a peg.,results/nominal/review/t016.png
+t017,FAILURE,offscreen-render review,Mug is on the floor and not supported by a peg.,results/nominal/review/t017.png
+t018,FAILURE,offscreen-render review,Mug is on the floor and not supported by a peg.,results/nominal/review/t018.png
+t019,FAILURE,offscreen-render review,Mug is on the floor and not supported by a peg.,results/nominal/review/t019.png
+t020,FAILURE,offscreen-render review,Mug is on the floor and not supported by a peg.,results/nominal/review/t020.png
+t021,FAILURE,offscreen-render review,Close-up shows the mug upright on the floor; the handle is not on a peg.,results/nominal/review/t021.png; results/nominal/review/t021_close.png
+t022,FAILURE,offscreen-render review,Mug is on the floor and not supported by a peg.,results/nominal/review/t022.png
+t023,FAILURE,offscreen-render review,Mug is on the floor and not supported by a peg.,results/nominal/review/t023.png
+t024,FAILURE,offscreen-render review,Close-up shows the mug upright on the floor next to the rack.,results/nominal/review/t024.png; results/nominal/review/t024_close.png
+t025,FAILURE,offscreen-render review,Mug is on the floor and not supported by a peg.,results/nominal/review/t025.png
+t026,SUCCESS,offscreen-render review,"Final frame is a tilted hang on a peg, off the floor, stable from 8 s to 15 s.",results/nominal/review/t026.png
+t027,SUCCESS,offscreen-render review,"Final frame is a tilted hang on a peg, off the floor, stable from 8 s to 15 s.",results/nominal/review/t027.png
+t028,SUCCESS,offscreen-render review,"Final frame is a tilted hang on a peg, off the floor, stable from 8 s to 15 s.",results/nominal/review/t028.png
+t029,FAILURE,offscreen-render review,Mug leaves the rack and lies on its side on the floor.,results/nominal/review/t029.png
+t030,FAILURE,offscreen-render review,"Close-up shows the mug upright on the floor, not suspended from a peg.",results/nominal/review/t030.png; results/nominal/review/t030_close.png
+t031,FAILURE,offscreen-render review,Mug leaves the rack and lies on its side on the floor.,results/nominal/review/t031.png
+t032,SUCCESS,offscreen-render review,"Final frame is a tilted hang on a peg, off the floor, stable from 8 s to 15 s.",results/nominal/review/t032.png
+t033,SUCCESS,offscreen-render review,"Final frame is a tilted hang on a peg, off the floor, stable from 8 s to 15 s.",results/nominal/review/t033.png
+t034,SUCCESS,offscreen-render review,"Final frame is a tilted hang on a peg, off the floor, stable from 8 s to 15 s.",results/nominal/review/t034.png
+t035,SUCCESS,offscreen-render review,"Final frame is a tilted hang on a peg, off the floor, stable from 8 s to 15 s.",results/nominal/review/t035.png
+t036,SUCCESS,offscreen-render review,"Final frame is a tilted hang on a peg, off the floor, stable from 8 s to 15 s.",results/nominal/review/t036.png
+t037,SUCCESS,offscreen-render review,"Final frame is a tilted hang on a peg, off the floor, stable from 8 s to 15 s.",results/nominal/review/t037.png
+t038,SUCCESS,offscreen-render review,"Final frame is a tilted hang on a peg, off the floor, stable from 8 s to 15 s.",results/nominal/review/t038.png
+t039,SUCCESS,offscreen-render review,"Final frame is a tilted hang on a peg, off the floor, stable from 8 s to 15 s.",results/nominal/review/t039.png
