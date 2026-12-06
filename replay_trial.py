@@ -3,6 +3,7 @@
 
 Headless machines can write an mp4 with --video. --viewer launches the MuJoCo
 viewer when a display is available.
+On a headless machine, pass --video to write an mp4 instead of opening a viewer.
 """
 import argparse
 import os
