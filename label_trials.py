@@ -2,6 +2,7 @@
 """Inspect or set independent visual labels.
 
 This command never copies detector predictions into the label column.
+Labels are set by inspection, never copied from detector predictions.
 """
 import argparse
 import sys
