@@ -6,6 +6,7 @@ Run with: python evaluate.py mug_on_rack.xml --seconds 15
 The printed criterion is the provisional detector. Batch trials, independent
 labels, and geometry variants are run with run_evaluation.py, compute_metrics.py,
 and run_geometry.py.
+The printed verdict comes from the provisional detector.
 """
 import argparse
 from pathlib import Path
