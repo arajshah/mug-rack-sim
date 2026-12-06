@@ -7,6 +7,7 @@ opening clear; a single concave mesh geom would collide as its convex hull.
 
 The object scale, colliders and initial pose are exploratory approximations, not
 measurements validated by Skye or ground-truth success conditions.
+The handle opening stays clear because the handle is built from several capsules, not one concave mesh.
 """
 from pathlib import Path
 from xml.etree import ElementTree as ET
