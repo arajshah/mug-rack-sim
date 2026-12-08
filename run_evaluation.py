@@ -3,6 +3,7 @@
 
 Predictions are written to trials.csv. manual_labels.csv is created blank and
 is not filled from those predictions.
+The script allows rendering and video generation to be skipped independently.
 """
 import argparse
 import os
