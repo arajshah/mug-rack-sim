@@ -5,6 +5,7 @@ The 1D model is exact for two point masses. The mug landscapes evaluate the
 one-sided nearest-neighbour cost on the saved samples, with the rigid pose
 restricted to the line between the HP and CP translations. That is the
 objective surface, not an optimizer trajectory.
+The script writes the one-dimensional model and Chamfer cost landscapes to model.json.
 """
 from __future__ import annotations
 
