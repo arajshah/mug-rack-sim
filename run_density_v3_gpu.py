@@ -2,6 +2,7 @@
 """Three-GPU queue for Chamfer alternatives. One process per visible GPU.
 
 Each finished configuration is written to results/chamfer_density_v3/runs/.
+The queue skips configurations that already have a result file.
 """
 from __future__ import annotations
 
