@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Join capability measurements with the earlier paired tables."""
+"""Join capability measurements with the earlier paired tables.
+The script writes updated paired CSV tables and a JSON summary of outcome rates.
+"""
 from __future__ import annotations
 
 import csv
