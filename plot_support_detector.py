@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Stage 1 plots. Needs matplotlib (.venv-psw)."""
+"""Stage 1 plots. Needs matplotlib (.venv-psw).
+The script plots support shares by reference class and detector threshold sensitivity.
+"""
 from __future__ import annotations
 
 import csv
