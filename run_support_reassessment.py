@@ -6,6 +6,7 @@
 
 Original result directories are read only. The original detector outcome is
 recomputed on replay and compared with the stored value to confirm fidelity.
+The measurement stage skips scenes with existing measurement files.
 """
 from __future__ import annotations
 
