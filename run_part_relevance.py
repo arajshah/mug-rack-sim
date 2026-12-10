@@ -3,6 +3,8 @@
 
 Reads results/part_relevance_v1/PROTOCOL.md rules via mugrack.part_relevance.
 Does not edit baseline scenes, detector thresholds, or earlier result files.
+
+Demonstration poses come from mugrack.part_relevance as DEMO_POS and DEMO_QUAT.
 """
 from __future__ import annotations
 
