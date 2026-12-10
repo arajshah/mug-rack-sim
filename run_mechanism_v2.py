@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Stage 3 synthetic SE(3) checks and correspondence counts. CPU only."""
+"""Stage 3 synthetic SE(3) checks and correspondence counts. CPU only.
+
+Synthetic clouds use seed 0 with 40 points per part and three fixed cases: translation, rotation, and both.
+"""
 from __future__ import annotations
 
 import json
