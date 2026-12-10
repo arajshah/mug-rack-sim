@@ -8,6 +8,8 @@
 
 Detector thresholds are unchanged. Earlier result directories are not read
 or written except through the shared library code.
+
+Sample files live under results/chamfer_density_v1/samples, with IDs encoding condition, mode, cup-to-handle ratio, and seed.
 """
 from __future__ import annotations
 
