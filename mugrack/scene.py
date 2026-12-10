@@ -1,4 +1,7 @@
-"""Build mug/rack MJCF without modifying the two baseline scene files."""
+"""Build mug/rack MJCF without modifying the two baseline scene files.
+
+Generated scenes use a 0.002 s timestep with implicitfast integration.
+"""
 from __future__ import annotations
 
 from pathlib import Path
