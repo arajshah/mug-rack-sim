@@ -7,6 +7,8 @@ across the five ratios is below half the baseline's. Physical success is
 reported after that rule and is not used to choose it.
 
     .venv/bin/python run_density_v2.py
+
+Reads the saved samples under results/chamfer_density_v1 and writes geometric_screen.json and alignment_results.csv under results/chamfer_density_v2.
 """
 from __future__ import annotations
 
