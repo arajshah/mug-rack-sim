@@ -3,7 +3,6 @@
 
 Writes results/v2/. Does not modify results/nominal, results/geometry, or the
 manual label files.
-The resimulation writes its results under results/v2.
 """
 import argparse
 import os
