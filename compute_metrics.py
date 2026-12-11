@@ -3,7 +3,6 @@
 
 Exits with status 2 when no SUCCESS/FAILURE labels are present. Predictions
 are not copied into the label file.
-A run with no SUCCESS/FAILURE labels exits with status 2.
 """
 import argparse
 import sys
