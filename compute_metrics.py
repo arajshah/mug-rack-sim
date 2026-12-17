@@ -30,6 +30,7 @@ def main():
         print(f'missing labels: {labels}', file=sys.stderr)
         print('Accuracy is not reported because there is no independent label file.', file=sys.stderr)
         return 2
+    # Read predictions and independent labels separately before scoring.
     report = score_predictions(read_rows(predictions), read_labels(labels))
     write_report(report_path, report)
     print(format_report(report))
