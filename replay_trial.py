@@ -58,6 +58,7 @@ def main():
             data.qpos[:] = 0
             data.qvel[:] = 0
             data.qpos[: frames.shape[1]] = frames[index['i'] % len(frames)]
+            # Recompute derived state from the recorded pose without integrating dynamics.
             mujoco.mj_forward(model, data)
             index['i'] += 1
 
