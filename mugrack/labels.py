@@ -36,6 +36,7 @@ def read_labels(path: Path) -> dict[str, dict]:
         trial_id = (row.get('trial_id') or '').strip()
         if not trial_id:
             continue
+        # Strip surrounding whitespace and convert labels to uppercase.
         label = (row.get('label') or '').strip().upper()
         labels[trial_id] = {
             'trial_id': trial_id,
