@@ -21,6 +21,7 @@ def rewrite_vertices(src: Path, dst: Path, transform):
     if not src.exists():
         raise FileNotFoundError(f'Missing mesh: {src}')
     lines = []
+    # Transform vertex positions while preserving all other OBJ records.
     for line in src.read_text().splitlines():
         if line.startswith('v '):
             _, x, y, z = line.split()[:4]
