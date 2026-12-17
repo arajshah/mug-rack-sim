@@ -40,6 +40,7 @@ def main():
     if args.cmd == 'status':
         rows = read_labels(path)
         counts = {name: 0 for name in ('',) + LABELS}
+        # Count labels outside the allowed set as unlabeled.
         for row in rows.values():
             key = row['label'] if row['label'] in LABELS else ''
             counts[key] = counts.get(key, 0) + 1
