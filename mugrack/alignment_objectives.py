@@ -32,6 +32,7 @@ def weighted_kabsch(source: np.ndarray, target: np.ndarray, weights: np.ndarray)
     matrix = (centered_s * weights[:, None]).T @ centered_t
     _u, _s, vt = np.linalg.svd(matrix)
     rotation = vt.T @ _u.T
+    # Correct reflections so the fitted transform uses a proper rotation.
     if np.linalg.det(rotation) < 0:
         vt = vt.copy()
         vt[-1] *= -1
