@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Stage 1 plots. Needs matplotlib (.venv-psw).
 The script plots support shares by reference class and detector threshold sensitivity.
+Threshold curves compare development and held-out balanced accuracy with the height test on and off.
 """
 from __future__ import annotations
 
