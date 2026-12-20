@@ -3,6 +3,7 @@
 
 This command never copies detector predictions into the label column.
 Labels are set by inspection, never copied from detector predictions.
+The status command reports counts for each allowed label and for unlabeled trials.
 """
 import argparse
 import sys
