@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Re-simulate the saved nominal placements under a few geometry changes.
 The script accepts configuration and trial file paths and a simulation duration.
+Geometry variant results use results/geometry as the default output directory.
 """
 import argparse
 import os
