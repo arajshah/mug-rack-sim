@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Plots for results/chamfer_density_v1. Needs matplotlib (.venv-psw)."""
+"""Plots for results/chamfer_density_v1. Needs matplotlib (.venv-psw).
+Plots compare alignment errors and physical success rates across sampling ratios.
+"""
 from __future__ import annotations
 
 import csv
