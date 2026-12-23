@@ -1,6 +1,7 @@
 """Build mug/rack MJCF without modifying the two baseline scene files.
 
 Generated scenes use a 0.002 s timestep with implicitfast integration.
+Scene generation supports custom mug poses, collision geometry, and rack peg endpoints.
 """
 from __future__ import annotations
 
