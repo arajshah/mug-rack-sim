@@ -3,6 +3,7 @@
 The handle opening is the gap in the capsule collision proxy, not a measured
 feature of the visual mesh. HOLE_CENTER_LOCAL sits in the positive-clearance
 part of that gap (about y=0.099, z=0.120 in the mug frame).
+Pose analysis checks peg crossings against the handle opening and collision clearance.
 """
 from __future__ import annotations
 
