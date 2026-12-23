@@ -2,6 +2,7 @@
 
 Review images do not include the detector prediction. Time stamps mark the
 panels so a fall and a hang can be told apart without reading the CSV.
+Saved joint positions are replayed to generate review panels, closeups, and video frames.
 """
 from __future__ import annotations
 
