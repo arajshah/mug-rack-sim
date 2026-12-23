@@ -13,6 +13,7 @@ force on geom2 is ``frame.T @ f[:3]``; the force on geom1 is its negative.
 Both the normal and the two friction components enter the vertical sum.
 
 See results/support_detector_v1/PROTOCOL.md.
+Optional counterfactual trials measure mug drops after disabling selected rack components.
 """
 from __future__ import annotations
 
