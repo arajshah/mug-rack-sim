@@ -7,6 +7,7 @@ The printed criterion is the provisional detector. Batch trials, independent
 labels, and geometry variants are run with run_evaluation.py, compute_metrics.py,
 and run_geometry.py.
 The default evaluation runs mug_on_rack.xml for four seconds.
+Pass --seconds to change how long the simulation runs.
 """
 import argparse
 from pathlib import Path
