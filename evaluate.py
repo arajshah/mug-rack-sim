@@ -8,6 +8,7 @@ labels, and geometry variants are run with run_evaluation.py, compute_metrics.py
 and run_geometry.py.
 The default evaluation runs mug_on_rack.xml for four seconds.
 Pass --seconds to change how long the simulation runs.
+The scene file is given as a positional argument.
 """
 import argparse
 from pathlib import Path
