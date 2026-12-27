@@ -4,6 +4,7 @@
 Exits with status 2 when no SUCCESS/FAILURE labels are present. Predictions
 are not copied into the label file.
 The accuracy report is written to a Markdown file and printed to standard output.
+Labels are read independently of the predictions being scored.
 """
 import argparse
 import sys
