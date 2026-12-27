@@ -9,6 +9,7 @@ The object scale, colliders and initial pose are exploratory approximations, not
 measurements validated by Skye or ground-truth success conditions.
 The handle opening stays clear because the handle is built from several capsules, not one concave mesh.
 The module generates two baseline scene XML files with different initial mug positions.
+Collision geometry uses convex primitives rather than the visual meshes.
 """
 from pathlib import Path
 from xml.etree import ElementTree as ET
