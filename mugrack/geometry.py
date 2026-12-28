@@ -4,6 +4,7 @@ The rack and mug OBJ files are not used as collision meshes. MuJoCo would
 replace each mesh with its convex hull, which seals the handle hole and fuses
 the pegs into the rack. Those variants are listed in NOT_IMPLEMENTED and are
 not simulated.
+Geometry variants compare hanging predictions against nominal trials.
 """
 from __future__ import annotations
 
