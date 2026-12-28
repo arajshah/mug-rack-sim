@@ -3,6 +3,7 @@
 The per-relationship targets T_HP and T_CP come from Experiment 3's
 retargeted Kabsch step and stay fixed inside a condition. Only the cup and
 handle point sets used by the whole-object step change.
+Skew sampling keeps cup and handle point counts equal.
 
 See results/chamfer_density_v1/PROTOCOL.md.
 """
