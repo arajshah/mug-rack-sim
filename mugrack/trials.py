@@ -3,6 +3,7 @@
 Categories describe how the placement was constructed. They are not outcome
 labels. ``baseline_success`` and ``baseline_miss`` use the original scene
 files unchanged.
+Generated placements are screened for excessive initial contact penetration.
 """
 from __future__ import annotations
 
