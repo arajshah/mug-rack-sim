@@ -1,6 +1,6 @@
 # Mug/Rack MuJoCo Starter
 
-MuJoCo scene for a mug hanging on a rack. Visual meshes come from the supplied OBJ files. Collision geometry is a cup cylinder plus four handle capsules, and a base, pole, and four peg capsules. A mesh collider would use the convex hull and close the handle hole.
+MuJoCo scene for a mug hanging on a rack. Visual meshes come from the supplied OBJ files. Collision geometry is a cup cylinder plus four handle capsules, and a base, pole, and four peg capsules. A mesh collider would use the convex hull and close the handle hole. The handle opening is preserved by using separate capsule colliders.
 
 The two baseline scenes are left as originally generated:
 
