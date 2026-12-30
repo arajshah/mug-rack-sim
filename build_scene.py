@@ -10,6 +10,7 @@ measurements validated by Skye or ground-truth success conditions.
 The handle opening stays clear because the handle is built from several capsules, not one concave mesh.
 The module generates two baseline scene XML files with different initial mug positions.
 Collision geometry uses convex primitives rather than the visual meshes.
+Each generated scene is checked for XML syntax before it is written to disk.
 """
 from pathlib import Path
 from xml.etree import ElementTree as ET
