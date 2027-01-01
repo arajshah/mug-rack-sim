@@ -3,6 +3,7 @@
 
 Headless machines can write an mp4 with --video. --viewer launches the MuJoCo
 viewer when a display is available.
+The script looks up the requested trial ID in the results CSV to locate its saved files.
 """
 import argparse
 import os
