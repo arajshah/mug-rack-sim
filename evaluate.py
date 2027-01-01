@@ -9,6 +9,7 @@ and run_geometry.py.
 The default evaluation runs mug_on_rack.xml for four seconds.
 Pass --seconds to change how long the simulation runs.
 The scene file is given as a positional argument.
+The command-line entry point passes the scene path and simulation duration to mugrack.detector.run.
 """
 import argparse
 from pathlib import Path
